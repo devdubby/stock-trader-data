@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source": "naver_stock_json",
-  "generated_at": "2026-11-30T01:10:05.054Z",
+  "generated_at": "2026-11-30T02:10:07.537Z",
   "market_timezone": "Asia/Seoul",
   "trade_date": "2026-11-30",
-  "basis_label": "10:10 기준",
+  "basis_label": "11:10 기준",
   "update_policy": {
     "job_interval": "hourly",
     "stock_sections": "weekdays 09:00-15:40 KST only",
@@ -28,7 +28,7 @@
           "change_text": "상한가 540",
           "change_pct": 30,
           "tone": "up",
-          "volume": 58938,
+          "volume": 60002,
           "open_price": 1949,
           "high_price": 2340,
           "market_cap": 13281000000,
@@ -48,7 +48,7 @@
           "change_text": "상한가 356",
           "change_pct": 29.99,
           "tone": "up",
-          "volume": 831917,
+          "volume": 845464,
           "open_price": 1320,
           "high_price": 1543,
           "market_cap": 10183000000,
@@ -68,7 +68,7 @@
           "change_text": "상한가 343",
           "change_pct": 29.98,
           "tone": "up",
-          "volume": 126269,
+          "volume": 130015,
           "open_price": 1200,
           "high_price": 1487,
           "market_cap": 9730000000,
@@ -80,6 +80,26 @@
         },
         {
           "rank": 4,
+          "stock_name": "씨메스로보틱스",
+          "stock_code": "475400",
+          "market_scope": "KRX",
+          "price": 24150,
+          "change": 5570,
+          "change_text": "상한가 5,570",
+          "change_pct": 29.98,
+          "tone": "up",
+          "volume": 407052,
+          "open_price": 19700,
+          "high_price": 24150,
+          "market_cap": 285136000000,
+          "per": null,
+          "roe": -25.19,
+          "naver_url": "https://stock.naver.com/domestic/stock/475400/price",
+          "stock_name_en": "CMES Robotics Inc.",
+          "stock_name_en_source": "krx_global_listed_company"
+        },
+        {
+          "rank": 5,
           "stock_name": "형지엘리트",
           "stock_code": "093240",
           "market_scope": "KRX",
@@ -88,7 +108,7 @@
           "change_text": "상한가 413",
           "change_pct": 29.97,
           "tone": "up",
-          "volume": 685382,
+          "volume": 696076,
           "open_price": 1791,
           "high_price": 1791,
           "market_cap": 21989000000,
@@ -99,7 +119,7 @@
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "stock_name": "엘디티",
           "stock_code": "096870",
           "market_scope": "KRX",
@@ -108,7 +128,7 @@
           "change_text": "상한가 392",
           "change_pct": 29.97,
           "tone": "up",
-          "volume": 84011,
+          "volume": 84385,
           "open_price": 1402,
           "high_price": 1700,
           "market_cap": 13474000000,
@@ -119,7 +139,7 @@
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "stock_name": "에스앤더블류",
           "stock_code": "103230",
           "market_scope": "KRX",
@@ -128,7 +148,7 @@
           "change_text": "상한가 413",
           "change_pct": 29.97,
           "tone": "up",
-          "volume": 179552,
+          "volume": 188317,
           "open_price": 1791,
           "high_price": 1791,
           "market_cap": 12895000000,
@@ -139,7 +159,7 @@
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "stock_name": "아이씨티케이",
           "stock_code": "456010",
           "market_scope": "KRX",
@@ -148,7 +168,7 @@
           "change_text": "상한가 5,350",
           "change_pct": 29.97,
           "tone": "up",
-          "volume": 902793,
+          "volume": 1386759,
           "open_price": 21150,
           "high_price": 23200,
           "market_cap": 340086000000,
@@ -159,7 +179,7 @@
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "stock_name": "SG글로벌",
           "stock_code": "001380",
           "market_scope": "KRX",
@@ -168,7 +188,7 @@
           "change_text": "상한가 162",
           "change_pct": 29.94,
           "tone": "up",
-          "volume": 284749,
+          "volume": 288391,
           "open_price": 655,
           "high_price": 703,
           "market_cap": 15804000000,
@@ -179,7 +199,7 @@
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "stock_name": "조아제약",
           "stock_code": "034940",
           "market_scope": "KRX",
@@ -188,7 +208,7 @@
           "change_text": "상한가 433",
           "change_pct": 29.94,
           "tone": "up",
-          "volume": 132163,
+          "volume": 140409,
           "open_price": 1442,
           "high_price": 1879,
           "market_cap": 11642000000,
@@ -196,26 +216,6 @@
           "roe": -24.14,
           "naver_url": "https://stock.naver.com/domestic/stock/034940/price",
           "stock_name_en": "ChoA Pharm.",
-          "stock_name_en_source": "krx_global_listed_company"
-        },
-        {
-          "rank": 10,
-          "stock_name": "인탑스",
-          "stock_code": "049070",
-          "market_scope": "KRX",
-          "price": 18790,
-          "change": 4330,
-          "change_text": "상한가 4,330",
-          "change_pct": 29.94,
-          "tone": "up",
-          "volume": 15655,
-          "open_price": 18790,
-          "high_price": 18790,
-          "market_cap": 295797000000,
-          "per": 14.43,
-          "roe": 2.45,
-          "naver_url": "https://stock.naver.com/domestic/stock/049070/price",
-          "stock_name_en": "INTOPS",
           "stock_name_en_source": "krx_global_listed_company"
         }
       ]
@@ -230,11 +230,11 @@
           "rank": 1,
           "theme_name": "딥페이크(deepfake)",
           "theme_no": "566",
-          "change_pct": 11.93,
+          "change_pct": 12.05,
           "three_day_avg_pct": null,
-          "up_count": 12,
+          "up_count": 13,
           "flat_count": 0,
-          "down_count": 2,
+          "down_count": 1,
           "leaders": [
             {
               "stock_name": "아이씨티케이",
@@ -251,9 +251,32 @@
         },
         {
           "rank": 2,
+          "theme_name": "전선",
+          "theme_no": "178",
+          "change_pct": 8.28,
+          "three_day_avg_pct": null,
+          "up_count": 8,
+          "flat_count": 0,
+          "down_count": 0,
+          "leaders": [
+            {
+              "stock_name": "가온전선",
+              "stock_code": "000500",
+              "naver_url": "https://stock.naver.com/domestic/stock/000500/price"
+            },
+            {
+              "stock_name": "LS에코에너지",
+              "stock_code": "229640",
+              "naver_url": "https://stock.naver.com/domestic/stock/229640/price"
+            }
+          ],
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/2?no=178"
+        },
+        {
+          "rank": 3,
           "theme_name": "생명보험",
           "theme_no": "283",
-          "change_pct": 7.78,
+          "change_pct": 7.58,
           "three_day_avg_pct": null,
           "up_count": 4,
           "flat_count": 0,
@@ -270,13 +293,13 @@
               "naver_url": "https://stock.naver.com/domestic/stock/085620/price"
             }
           ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/2?no=283"
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/3?no=283"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "theme_name": "증권",
           "theme_no": "151",
-          "change_pct": 7.58,
+          "change_pct": 7.57,
           "three_day_avg_pct": null,
           "up_count": 21,
           "flat_count": 0,
@@ -293,40 +316,17 @@
               "naver_url": "https://stock.naver.com/domestic/stock/016360/price"
             }
           ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/3?no=151"
-        },
-        {
-          "rank": 4,
-          "theme_name": "전선",
-          "theme_no": "178",
-          "change_pct": 7.53,
-          "three_day_avg_pct": null,
-          "up_count": 8,
-          "flat_count": 0,
-          "down_count": 0,
-          "leaders": [
-            {
-              "stock_name": "가온전선",
-              "stock_code": "000500",
-              "naver_url": "https://stock.naver.com/domestic/stock/000500/price"
-            },
-            {
-              "stock_name": "LS",
-              "stock_code": "006260",
-              "naver_url": "https://stock.naver.com/domestic/stock/006260/price"
-            }
-          ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/4?no=178"
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/4?no=151"
         },
         {
           "rank": 5,
           "theme_name": "조림사업",
           "theme_no": "400",
-          "change_pct": 7.48,
+          "change_pct": 7.08,
           "three_day_avg_pct": null,
-          "up_count": 8,
+          "up_count": 10,
           "flat_count": 0,
-          "down_count": 3,
+          "down_count": 1,
           "leaders": [
             {
               "stock_name": "한솔홈데코",
@@ -334,9 +334,9 @@
               "naver_url": "https://stock.naver.com/domestic/stock/025750/price"
             },
             {
-              "stock_name": "SK",
-              "stock_code": "034730",
-              "naver_url": "https://stock.naver.com/domestic/stock/034730/price"
+              "stock_name": "SUN&L",
+              "stock_code": "002820",
+              "naver_url": "https://stock.naver.com/domestic/stock/002820/price"
             }
           ],
           "naver_url": "https://stock.naver.com/market/stock/kr/theme/5?no=400"
@@ -345,11 +345,11 @@
           "rank": 6,
           "theme_name": "카메라모듈/부품",
           "theme_no": "41",
-          "change_pct": 7.19,
+          "change_pct": 6.81,
           "three_day_avg_pct": null,
           "up_count": 25,
-          "flat_count": 1,
-          "down_count": 1,
+          "flat_count": 0,
+          "down_count": 2,
           "leaders": [
             {
               "stock_name": "자화전자",
@@ -357,9 +357,9 @@
               "naver_url": "https://stock.naver.com/domestic/stock/033240/price"
             },
             {
-              "stock_name": "액트로",
-              "stock_code": "290740",
-              "naver_url": "https://stock.naver.com/domestic/stock/290740/price"
+              "stock_name": "LG이노텍",
+              "stock_code": "011070",
+              "naver_url": "https://stock.naver.com/domestic/stock/011070/price"
             }
           ],
           "naver_url": "https://stock.naver.com/market/stock/kr/theme/6?no=41"
@@ -368,10 +368,10 @@
           "rank": 7,
           "theme_name": "MLCC(적층세라믹콘덴서)",
           "theme_no": "405",
-          "change_pct": 6.96,
+          "change_pct": 6.51,
           "three_day_avg_pct": null,
-          "up_count": 10,
-          "flat_count": 1,
+          "up_count": 11,
+          "flat_count": 0,
           "down_count": 0,
           "leaders": [
             {
@@ -391,7 +391,7 @@
           "rank": 8,
           "theme_name": "반도체 기판(FC-BGA/PCB/MLB 등)",
           "theme_no": "608",
-          "change_pct": 6.92,
+          "change_pct": 6.41,
           "three_day_avg_pct": null,
           "up_count": 13,
           "flat_count": 0,
@@ -403,18 +403,41 @@
               "naver_url": "https://stock.naver.com/domestic/stock/011070/price"
             },
             {
-              "stock_name": "이수페타시스",
-              "stock_code": "007660",
-              "naver_url": "https://stock.naver.com/domestic/stock/007660/price"
+              "stock_name": "인텍플러스",
+              "stock_code": "064290",
+              "naver_url": "https://stock.naver.com/domestic/stock/064290/price"
             }
           ],
           "naver_url": "https://stock.naver.com/market/stock/kr/theme/8?no=608"
         },
         {
           "rank": 9,
+          "theme_name": "3D 프린터",
+          "theme_no": "326",
+          "change_pct": 6.18,
+          "three_day_avg_pct": null,
+          "up_count": 9,
+          "flat_count": 0,
+          "down_count": 2,
+          "leaders": [
+            {
+              "stock_name": "로킷헬스케어",
+              "stock_code": "376900",
+              "naver_url": "https://stock.naver.com/domestic/stock/376900/price"
+            },
+            {
+              "stock_name": "에스티아이",
+              "stock_code": "039440",
+              "naver_url": "https://stock.naver.com/domestic/stock/039440/price"
+            }
+          ],
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/9?no=326"
+        },
+        {
+          "rank": 10,
           "theme_name": "유리 기판",
           "theme_no": "557",
-          "change_pct": 6.66,
+          "change_pct": 6.16,
           "three_day_avg_pct": null,
           "up_count": 20,
           "flat_count": 0,
@@ -426,35 +449,12 @@
               "naver_url": "https://stock.naver.com/domestic/stock/009150/price"
             },
             {
-              "stock_name": "아이비젼웍스",
-              "stock_code": "469750",
-              "naver_url": "https://stock.naver.com/domestic/stock/469750/price"
+              "stock_name": "기가비스",
+              "stock_code": "420770",
+              "naver_url": "https://stock.naver.com/domestic/stock/420770/price"
             }
           ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/9?no=557"
-        },
-        {
-          "rank": 10,
-          "theme_name": "PCB(FPCB 등)",
-          "theme_no": "287",
-          "change_pct": 6.56,
-          "three_day_avg_pct": null,
-          "up_count": 28,
-          "flat_count": 0,
-          "down_count": 2,
-          "leaders": [
-            {
-              "stock_name": "이수페타시스",
-              "stock_code": "007660",
-              "naver_url": "https://stock.naver.com/domestic/stock/007660/price"
-            },
-            {
-              "stock_name": "삼성전기",
-              "stock_code": "009150",
-              "naver_url": "https://stock.naver.com/domestic/stock/009150/price"
-            }
-          ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/10?no=287"
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/10?no=557"
         }
       ]
     }
@@ -466,10 +466,10 @@
         {
           "id": "international_gold",
           "name": "국제 금",
-          "source_date_label": "2026.11.29 18:59",
-          "value": 3681.1,
-          "change": 41.5,
-          "change_text": "상승 41.5",
+          "source_date_label": "2026.11.29 19:59",
+          "value": 3669.5,
+          "change": 29.9,
+          "change_text": "상승 29.9",
           "tone": "up",
           "unit": "USD",
           "source": "뉴욕상품거래소 기준",
@@ -479,10 +479,10 @@
         {
           "id": "domestic_gold",
           "name": "국내 금",
-          "source_date_label": "2026.11.30 10:07",
-          "value": 159140,
-          "change": 1790,
-          "change_text": "상승 1,790",
+          "source_date_label": "2026.11.30 11:08",
+          "value": 158150,
+          "change": 800,
+          "change_text": "상승 800",
           "tone": "up",
           "unit": "KRW",
           "source": "한국거래소 기준",
@@ -493,10 +493,10 @@
       "international": {
         "id": "international_gold",
         "name": "국제 금",
-        "source_date_label": "2026.11.29 18:59",
-        "value": 3681.1,
-        "change": 41.5,
-        "change_text": "상승 41.5",
+        "source_date_label": "2026.11.29 19:59",
+        "value": 3669.5,
+        "change": 29.9,
+        "change_text": "상승 29.9",
         "tone": "up",
         "unit": "USD",
         "source": "뉴욕상품거래소 기준",
@@ -506,10 +506,10 @@
       "domestic": {
         "id": "domestic_gold",
         "name": "국내 금",
-        "source_date_label": "2026.11.30 10:07",
-        "value": 159140,
-        "change": 1790,
-        "change_text": "상승 1,790",
+        "source_date_label": "2026.11.30 11:08",
+        "value": 158150,
+        "change": 800,
+        "change_text": "상승 800",
         "tone": "up",
         "unit": "KRW",
         "source": "한국거래소 기준",
@@ -554,12 +554,12 @@
           "full_name": "니케이 225",
           "symbol": "NII@NI225",
           "country": "일본",
-          "value": 59750.17,
-          "change": 1039.06,
-          "change_pct": 1.77,
+          "value": 59539.01,
+          "change": 827.9,
+          "change_pct": 1.41,
           "tone": "up",
-          "source_date_label": "2026.11.30 09:55",
-          "last_updated_at": "2026-11-30T09:55:00+09:00",
+          "source_date_label": "2026.11.30 10:55",
+          "last_updated_at": "2026-11-30T10:55:02+09:00",
           "naver_url": "https://stock.naver.com/market/stock/global"
         },
         {
