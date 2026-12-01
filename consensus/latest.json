@@ -7,6 +7,75 @@
       "label": "12월 1일 (화) 오늘",
       "stocks": [
         {
+          "stock_name": "SK하이닉스",
+          "stock_name_en": "SK hynix Inc.",
+          "stock_code": "000660",
+          "market": "KOSPI",
+          "sector": "반도체",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "strong_buy",
+          "reasoning": "현재 130만원 1차 목표가 달성 후 140만원까지 상향 가능하다고 강력 주장. 110만원대 이하에서의 매수 시 리스크는 2% 미만이며 30% 이상의 수익 기대 가능. 분석가가 과거 여러 번 정확히 맞힌 종목으로, 반도체 호황과 외국인 지속 매수세를 배경으로 신용 몰빵(전액 신용거래)까지 권장. AI 수요 증가와 미국 시장 급등으로 반도체 섹터 전반이 강세.",
+          "reasoning_en": "After the current 1.3M won target is achieved, the analyst strongly argues the price could rise to 1.4M won. Buying below 1.1M won presents downside risk of less than 2% with potential gains exceeding 30%. The analyst cites a track record of accurate calls and points to semiconductor sector strength driven by semiconductor boom, sustained foreign buying, rising AI demand, and US market surge, even recommending full margin trading despite inherent leverage risks.",
+          "target_price": 1400000.0,
+          "content_url": "https://www.youtube.com/watch?v=c52Ix-Hpglc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 2987000.0,
+            "all_time_high_date": "2026-06-25",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:52.120725Z"
+          }
+        },
+        {
+          "stock_name": "SK하이닉스",
+          "stock_name_en": "SK hynix Inc.",
+          "stock_code": "000660",
+          "market": "KOSPI",
+          "sector": "반도체",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "buy",
+          "reasoning": "자사주 매입을 2배로 올려 800억 규모의 매수를 진행 중이며, 외국인들이 반도체 섹터에 집중 매수하고 있다. 금리 피크가 나올 경우 메모리 기업들의 저점 반등이 가능하며, 하루 종일 2조 3천억 중 상당 부분이 SK하이닉스와 삼성전자 등 반도체주에 집중되었다. 12월 FED 금리 인상 이후 1월에 추가 인상을 시사하지 않으면 금리 피크가 확정되어 반도체 주가 상승 가능성이 높다.",
+          "reasoning_en": "The company has doubled its share buyback program to approximately 800 billion won, while foreign investors are concentrating purchases in the semiconductor sector. Memory chip companies could experience a rebound from lows if interest rates peak; a significant portion of daily trading volume has concentrated in semiconductor stocks like SK Hynix and Samsung Electronics. If the Fed refrains from signaling additional rate hikes in January following December's increase, a rate peak would be confirmed, potentially supporting semiconductor stock gains.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=8XtMD_5upqg",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 2987000.0,
+            "all_time_high_date": "2026-06-25",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:52.120725Z"
+          }
+        },
+        {
+          "stock_name": "삼성전자",
+          "stock_name_en": "Samsung Electronics Co., Ltd.",
+          "stock_code": "005930",
+          "market": "KOSPI",
+          "sector": "전자제품",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "buy",
+          "reasoning": "외국인들이 반도체 섹터 중심으로 매수하면서 하루 2조 3천억 중 상당 부분이 삼성전자에 포함되었다. S&P7 여덟 종목 집중 매수의 핵심 대상이며, 금리 피크 시점에서 메모리 사업 호전이 예상된다. 하락 추세선을 돌파하고 외국인 현물 매수세가 3거래일 연속으로 이어지고 있다.",
+          "reasoning_en": "Foreign investors are concentrating purchases in the semiconductor sector, with a significant portion of approximately 2.3 trillion won daily inflows directed toward Samsung Electronics. The company is a core target within concentrated buying of S&P 7 stocks, and memory business improvement is anticipated as interest rates approach their peak. The stock has broken through its downtrend line, and foreign institutional buying has continued for three consecutive trading days.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=8XtMD_5upqg",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 374500.0,
+            "all_time_high_date": "2026-06-19",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:50.463240Z"
+          }
+        },
+        {
           "stock_name": "Alphabet",
           "stock_name_en": "Alphabet",
           "stock_code": "GOOGL",
@@ -26,7 +95,7 @@
             "all_time_high_date": "2026-05-18",
             "gap_from_high_pct": null,
             "currency": "USD",
-            "fetched_at": "2026-12-01T01:32:47.026236Z"
+            "fetched_at": "2026-12-01T05:33:12.189738Z"
           }
         },
         {
@@ -42,7 +111,15 @@
           "reasoning_en": null,
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=VOYPf13NE4k",
-          "price_info": null
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 432.33,
+            "all_time_high_date": "2026-10-06",
+            "gap_from_high_pct": null,
+            "currency": "USD",
+            "fetched_at": "2026-12-01T05:33:12.506917Z"
+          }
         },
         {
           "stock_name": "Tesla",
@@ -64,7 +141,7 @@
             "all_time_high_date": "2025-12-22",
             "gap_from_high_pct": null,
             "currency": "USD",
-            "fetched_at": "2026-12-01T01:32:47.340774Z"
+            "fetched_at": "2026-12-01T05:33:03.864642Z"
           }
         },
         {
@@ -77,7 +154,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "buy",
           "reasoning": "에너지 인프라 관련 종목으로 오랜만에 강세를 보이고 있으며, 텍사스 데이터센터의 전력 공급 수요 증가와 연료전지 기술에 대한 관심 증대로 인해 긍정적 전망이 형성되고 있습니다. 텍사스 데이터센터 인허가 가속화는 중기적 성장 기회를 제공합니다.",
-          "reasoning_en": "Energy infrastructure stocks are showing strength after a long period of weakness, with positive outlook forming due to increased power supply demand from Texas data centers and growing interest in fuel cell technology. The acceleration of Texas data center permitting provides medium-term growth opportunities.",
+          "reasoning_en": "Energy infrastructure stocks are showing renewed strength after a long period, with positive outlook forming due to increased power supply demand from Texas data centers and growing interest in fuel cell technology. The acceleration of Texas data center permitting provides medium-term growth opportunities.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=QPFLEYNXR_k",
           "price_info": {
@@ -87,7 +164,30 @@
             "all_time_high_date": "2026-05-07",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:33:07.398267Z"
+            "fetched_at": "2026-12-01T05:33:32.579145Z"
+          }
+        },
+        {
+          "stock_name": "삼성전기",
+          "stock_name_en": "Samsung Electro-Mechanics Co., Ltd.",
+          "stock_code": "009150",
+          "market": "KOSPI",
+          "sector": "IT/테크",
+          "influencer_name": "신사임당",
+          "influencer_id": "sinsa",
+          "recommendation_type": "buy",
+          "reasoning": "공매도 세력이 많이 포지셔닝하고 있는 종목으로, 증시 펀드 가동 발표 등 긍정적 뉴스가 나올 때마다 급상승하는 패턴을 보이고 있다. 공매도 커버링에 따른 급등 가능성이 높으며, 자사주 매입 등 긍정적 모멘텀도 있다. 다만 공매도 세력이 많다는 것이 변동성이 높다는 의미이므로 리스크 관리가 필요하다.",
+          "reasoning_en": "The stock has significant short-seller positioning, exhibiting sharp rallies whenever positive news emerges, such as market fund activation announcements. There is high potential for a squeeze-driven surge as short positions cover, supported by positive catalysts like share buybacks. However, the large short-seller presence indicates elevated volatility, requiring careful risk management.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=gmxVoFm2hm4",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 2417000.0,
+            "all_time_high_date": "2026-06-19",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:33:20.393602Z"
           }
         },
         {
@@ -100,7 +200,7 @@
           "influencer_id": "etop1",
           "recommendation_type": "hold",
           "reasoning": "현재 35만원에서 17만원까지 하락했으나, 여전히 추가 하락 가능성이 있습니다. 다만 AI 산업의 실질적 수익성이 있고 정부 차원의 지원 가능성이 높아 장기적으로는 회복될 가능성이 있습니다. 현재 저점 이탈 후 기술적 반등을 보고 위험도가 낮아진 종목부터 보유를 권장합니다.",
-          "reasoning_en": "The stock has fallen from 350,000 won to 170,000 won, though further downside remains possible. However, the AI industry demonstrates tangible profitability and government support appears likely, suggesting potential for long-term recovery. It is recommended to hold positions in stocks that have broken out from recent lows and shown technical rebounds, as these present lower risk.",
+          "reasoning_en": "The stock has fallen from 350,000 won to 170,000 won, though further downside remains possible. However, the AI industry shows genuine profitability potential and government support is likely, suggesting long-term recovery prospects. Holding is recommended once the stock breaks above current lows and shows technical rebound, as risk diminishes from that point.",
           "target_price": 170000.0,
           "content_url": "https://www.youtube.com/watch?v=zWOYUyjpZrE",
           "price_info": {
@@ -110,7 +210,7 @@
             "all_time_high_date": "2026-06-19",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:41.193781Z"
+            "fetched_at": "2026-12-01T05:32:50.463240Z"
           }
         },
         {
@@ -123,7 +223,7 @@
           "influencer_id": "etop1",
           "recommendation_type": "hold",
           "reasoning": "메모리 칩 가격 하락과 공급 과잉에 대한 우려가 이미 주가에 반영되어 있습니다. 현재 가격은 향후 악재까지 선반영된 상태로 판단되며, AI 산업의 실질적 수익창출 능력으로 인해 장기적 회복 가능성이 존재합니다. 저점 확인 후 기술적 반등 시점을 활용한 보유 권장입니다.",
-          "reasoning_en": "Concerns about memory chip price declines and supply oversupply are already reflected in the current stock price, which is considered to have priced in near-term headwinds. Despite near-term challenges, there exists long-term recovery potential driven by the AI industry's substantive earnings generation capability. The recommendation is to hold and capitalize on technical rebound opportunities after a bottom is confirmed.",
+          "reasoning_en": "Concerns about memory chip price declines and supply oversupply are already reflected in the current stock price, which appears to have priced in forthcoming headwinds. The company has long-term recovery potential supported by the AI industry's actual profit-generating capabilities. The recommendation is to hold and capitalize on technical rebounds after a bottom is confirmed.",
           "target_price": 200000.0,
           "content_url": "https://www.youtube.com/watch?v=zWOYUyjpZrE",
           "price_info": {
@@ -133,7 +233,7 @@
             "all_time_high_date": "2026-06-25",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:42.796118Z"
+            "fetched_at": "2026-12-01T05:32:52.120725Z"
           }
         },
         {
@@ -156,7 +256,99 @@
             "all_time_high_date": "2026-10-06",
             "gap_from_high_pct": null,
             "currency": "USD",
-            "fetched_at": "2026-12-01T01:32:45.162632Z"
+            "fetched_at": "2026-12-01T05:32:54.257588Z"
+          }
+        },
+        {
+          "stock_name": "에코프로",
+          "stock_name_en": "Ecopro Co., Ltd.",
+          "stock_code": "086520",
+          "market": "KOSDAQ GLOBAL",
+          "sector": "2차전지",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "hold",
+          "reasoning": "2차 전지 섹터 종목으로 언급되며, 외국인 매수로 바닥 탈피 중이라고 평가. 구체적 목표가는 제시하지 않았으나 긍정적 전망을 제시.",
+          "reasoning_en": "The stock is mentioned as a secondary battery sector company and is assessed to be breaking out from bottom levels driven by foreign investor buying. While no specific price target was provided, a positive outlook was presented.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=c52Ix-Hpglc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 301957.0,
+            "all_time_high_date": "2023-07-26",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:57.937611Z"
+          }
+        },
+        {
+          "stock_name": "삼성SDI",
+          "stock_name_en": "Samsung SDI Co., Ltd.",
+          "stock_code": "006400",
+          "market": "KOSPI",
+          "sector": "2차전지",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "hold",
+          "reasoning": "2차 전지 섹터 대표주로 외국인 매수와 함께 바닥 탈피 중이라고 언급.",
+          "reasoning_en": "As a representative stock in the secondary battery sector, it is noted to be escaping from bottom levels alongside foreign investor buying.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=c52Ix-Hpglc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 810639.0,
+            "all_time_high_date": "2021-08-13",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:59.428002Z"
+          }
+        },
+        {
+          "stock_name": "LG화학",
+          "stock_name_en": "LG Chem, Ltd.",
+          "stock_code": "051910",
+          "market": "KOSPI",
+          "sector": "소재",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "hold",
+          "reasoning": "2차 전지 섹터 주요 종목으로, 어제 급등을 기록했으며 천일선 아래에서도 양봉으로 뻗어나가고 있다고 평가. 분석가의 예측이 적중한 사례로 제시.",
+          "reasoning_en": "As a major stock in the secondary battery sector, it surged sharply yesterday and is continuing to extend with bullish candlesticks even below the 1,000-day moving average. It is cited as an example where the analyst's prediction proved accurate.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=c52Ix-Hpglc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 1050000.0,
+            "all_time_high_date": "2021-01-14",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:33:01.116090Z"
+          }
+        },
+        {
+          "stock_name": "레인보우로보틱스",
+          "stock_name_en": "Rainbow Robotics Co.,Ltd.",
+          "stock_code": "277810",
+          "market": "KOSDAQ",
+          "sector": "산업재",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "hold",
+          "reasoning": "바닥에서 거의 1-2배 정도 올랐으며, 로봇주 섹터가 금요일부터 어제까지 강한 상승세를 보이고 있다. 현재 주도주인지 추세 지속 여부는 더 지켜봐야 하지만, 반등 국면에서 긍정적 움직임을 보이는 종목이다.",
+          "reasoning_en": "The stock has risen approximately 1-2 times from its bottom, and the robotics sector has shown strong upward momentum from Friday through yesterday. While it remains unclear whether this stock is a market leader or whether the trend will sustain, it is displaying positive movement during this rebound phase.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=8XtMD_5upqg",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 979000.0,
+            "all_time_high_date": "2026-05-12",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:33:10.052347Z"
           }
         },
         {
@@ -179,7 +371,7 @@
             "all_time_high_date": "2026-10-06",
             "gap_from_high_pct": null,
             "currency": "USD",
-            "fetched_at": "2026-12-01T01:32:45.162632Z"
+            "fetched_at": "2026-12-01T05:32:54.257588Z"
           }
         },
         {
@@ -192,7 +384,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "현재 800만 명의 주주가 보유 중이며, 반도체 사이클 회복과 2025년 트럼프 행정부의 긍정적 시장 환경이 형성될 것으로 예상됩니다. 2017년 1기 트럼프 집권 첫해처럼 호황장이 올 가능성이 높으며, 반도체 업황 개선이 주요 수익 동력이 될 것으로 전망됩니다. 다만 금리 인상, 엔비디아 청문회 등 단기 리스크가 존재합니다.",
-          "reasoning_en": "With currently 8 million shareholders holding the stock, a semiconductor cycle recovery is anticipated alongside a positive market environment under the Trump administration in 2025. A boom similar to the first year of Trump's presidency in 2017 is likely, with semiconductor industry improvement expected to be a key earnings driver. However, near-term risks include potential rate hikes and regulatory scrutiny such as the Nvidia hearing.",
+          "reasoning_en": "The stock is currently held by 8 million shareholders, with expectations for a semiconductor cycle recovery and a positive market environment under the Trump administration in 2025. A boom period is likely similar to the first year of Trump's first term in 2017, with improved semiconductor conditions expected to be a key earnings driver. However, near-term risks include interest rate increases and potential Nvidia hearings.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=kALU8zEIQgI",
           "price_info": {
@@ -202,7 +394,7 @@
             "all_time_high_date": "2026-06-19",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:41.193781Z"
+            "fetched_at": "2026-12-01T05:32:50.463240Z"
           }
         },
         {
@@ -215,7 +407,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "400만 명의 주주가 보유 중인 대형 반도체 기업으로, 2025년 반도체 사이클 회복에 따른 수익 개선이 예상됩니다. 2018년 패턴 반복을 피하고 2019년으로의 전환처럼 긍정적 흐름이 형성될 가능성이 있습니다. 다만 여전히 금리 인상 리스크와 단기 변동성이 높은 상황입니다.",
-          "reasoning_en": "A large semiconductor company held by 4 million shareholders is expected to see earnings improvement as the semiconductor cycle recovers in 2025. There is potential for a positive transition similar to the 2019 shift, while avoiding the 2018 downturn pattern. However, interest rate hike risks and elevated short-term volatility remain concerns.",
+          "reasoning_en": "A major semiconductor company held by 4 million shareholders is expected to see revenue improvement as the semiconductor cycle recovers in 2025. There is potential for positive momentum similar to the 2019 transition while avoiding the 2018 downturn pattern. However, risks remain from interest rate increases and elevated short-term volatility.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=kALU8zEIQgI",
           "price_info": {
@@ -225,7 +417,7 @@
             "all_time_high_date": "2026-06-25",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:42.796118Z"
+            "fetched_at": "2026-12-01T05:32:52.120725Z"
           }
         },
         {
@@ -238,7 +430,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "미국 반도체 시장의 상승 흐름과 AI 데이터센터 수요의 중심 종목으로, 현재 약 3% 상승하고 있습니다. 최근 반도체 위주의 긍정적 시장 분위기에서 선호되고 있으며, 쇼트커버링의 혜택을 받는 종목 중 하나입니다. 다만 인위적 상승 요인이 있어 보유 수준의 긍정성입니다.",
-          "reasoning_en": "The stock is a core play in the uptrend of the U.S. semiconductor market and AI data center demand, currently up approximately 3%. It is favored amid recent positive market sentiment centered on semiconductors and stands to benefit from short covering. However, given signs of artificially-driven gains, the outlook warrants a cautious hold-and-monitor stance rather than strong conviction.",
+          "reasoning_en": "The stock is gaining approximately 3% as a key player in the rising U.S. semiconductor market and AI data center demand. It is favored in the recent positive market sentiment centered on semiconductors and benefits from short covering. However, given signs of artificial upward pressure, the outlook remains cautiously positive at a holding level.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=TJCjfyqGtaY",
           "price_info": {
@@ -248,7 +440,7 @@
             "all_time_high_date": "2026-06-25",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:42.796118Z"
+            "fetched_at": "2026-12-01T05:32:52.120725Z"
           }
         },
         {
@@ -261,7 +453,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "반도체 섹터 상승의 혜택을 함께 받는 종목으로, 현재 긍정적인 분위기에서 먼저 오르고 있는 상황입니다. AI 인프라 관련 수요와 연계되는 부분이 있으나, 명시적인 강한 추천 근거보다는 현재의 반도체 긍정 사이클에서의 동반 상승으로 평가됩니다.",
-          "reasoning_en": "The stock benefits from the semiconductor sector's upward momentum and is currently rising in the positive market sentiment. While there are connections to AI infrastructure-related demand, the appreciation is assessed more as a beneficiary of the current semiconductor positive cycle rather than on explicit strong fundamental reasons.",
+          "reasoning_en": "The stock benefits from the semiconductor sector's upward momentum and is currently rising amid positive sentiment. While there is some connection to AI infrastructure-related demand, the appreciation appears to be more a result of riding the current positive semiconductor cycle rather than based on explicit strong fundamental catalysts.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=TJCjfyqGtaY",
           "price_info": {
@@ -271,7 +463,7 @@
             "all_time_high_date": "2026-06-19",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:55.537435Z"
+            "fetched_at": "2026-12-01T05:33:20.393602Z"
           }
         },
         {
@@ -284,7 +476,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "현재 시장 강세를 주도하는 대형주로서 1.5% 강세를 보이고 있으며, 반도체 및 AI 인프라 중심의 긍정적 시장 흐름에 혜택을 받고 있습니다. 시가총액 상위 종목으로 국내 기관 및 외국인 수급의 중심이 되고 있으나, 현재 가격 수준에서의 추가 상승 여력에 대해서는 명시적 의견이 없습니다.",
-          "reasoning_en": "As a large-cap stock leading current market strength, it shows a 1.5% gain and benefits from positive market flows centered on semiconductors and AI infrastructure. It serves as a focal point for domestic institutional and foreign investor demand as a top-tier market-cap name, though there is no explicit view on upside potential from current price levels.",
+          "reasoning_en": "As a large-cap stock leading current market strength, it shows 1.5% gains and benefits from positive market flows centered on semiconductors and AI infrastructure. It serves as a focal point for domestic institutional and foreign investor flows as a top-tier market-cap stock, though no explicit view is offered on additional upside potential at current price levels.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=QPFLEYNXR_k",
           "price_info": {
@@ -294,7 +486,7 @@
             "all_time_high_date": "2026-06-19",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:41.193781Z"
+            "fetched_at": "2026-12-01T05:32:50.463240Z"
           }
         },
         {
@@ -307,7 +499,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "메모리 반도체 업체로서 3%대 강세를 보이고 있으며, 미국장의 메모리 및 스토리지 중심의 AI 인프라 호황에 직접적으로 혜택을 받는 종목입니다. 현재 시장의 긍정적 흐름 속에서 강한 위치를 차지하고 있습니다.",
-          "reasoning_en": "As a memory semiconductor company, it is showing strong momentum in the 3% range and directly benefits from the AI infrastructure boom centered on memory and storage in the US market. The stock currently holds a strong position amid the market's positive momentum.",
+          "reasoning_en": "As a memory semiconductor manufacturer, the company is showing strong performance in the 3% range and directly benefits from the AI infrastructure boom centered on memory and storage in the US market. It maintains a strong position amid the current positive market sentiment.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=QPFLEYNXR_k",
           "price_info": {
@@ -317,7 +509,7 @@
             "all_time_high_date": "2026-06-25",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:42.796118Z"
+            "fetched_at": "2026-12-01T05:32:52.120725Z"
           }
         },
         {
@@ -330,7 +522,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "전력 인프라 관련 기업으로 오늘 거래에서 상당히 강한 편의 모습을 보이고 있습니다. 데이터센터 확대에 따른 전력 인프라 수요 증가의 직접적 수혜자로 평가됩니다.",
-          "reasoning_en": "As a power infrastructure company, the stock is showing considerable strength in today's trading. It is assessed as a direct beneficiary of increased power infrastructure demand driven by data center expansion.",
+          "reasoning_en": "As a power infrastructure company, it is showing notably strong performance in today's trading. It is evaluated as a direct beneficiary of increased power infrastructure demand driven by data center expansion.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=QPFLEYNXR_k",
           "price_info": {
@@ -340,7 +532,7 @@
             "all_time_high_date": "2026-05-07",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:33:09.591084Z"
+            "fetched_at": "2026-12-01T05:33:34.616761Z"
           }
         },
         {
@@ -353,7 +545,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "데이터센터 건설 관련 기업으로 현재 강한 모습을 보이고 있으며, 텍사스 데이터센터 프로젝트 확대에 따른 간접적 수혜를 기대할 수 있습니다.",
-          "reasoning_en": "As a company involved in data center construction, it is currently showing strong performance and is expected to benefit indirectly from the expansion of data center projects in Texas.",
+          "reasoning_en": "The company, which operates in data center construction, is currently showing strong performance and is expected to benefit indirectly from the expansion of Texas data center projects.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=QPFLEYNXR_k",
           "price_info": {
@@ -363,7 +555,7 @@
             "all_time_high_date": "2026-04-08",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:33:11.547613Z"
+            "fetched_at": "2026-12-01T05:33:36.504208Z"
           }
         },
         {
@@ -376,7 +568,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "hold",
           "reasoning": "강원 지역 데이터센터 프로젝트와 관련하여 현재 강한 모습을 보이고 있습니다. 국내 데이터센터 확대 추세에 따른 수혜 종목으로 평가됩니다.",
-          "reasoning_en": "The company is showing strong performance related to its data center project in the Gangwon region. It is evaluated as a beneficiary stock from the domestic data center expansion trend.",
+          "reasoning_en": "The company is showing strong performance related to its data center project in the Gangwon region. It is assessed as a beneficiary stock from the domestic data center expansion trend.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=QPFLEYNXR_k",
           "price_info": {
@@ -386,7 +578,76 @@
             "all_time_high_date": "2026-08-27",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:33:13.613700Z"
+            "fetched_at": "2026-12-01T05:33:38.647157Z"
+          }
+        },
+        {
+          "stock_name": "삼성전자",
+          "stock_name_en": "Samsung Electronics Co., Ltd.",
+          "stock_code": "005930",
+          "market": "KOSPI",
+          "sector": "전자제품",
+          "influencer_name": "신사임당",
+          "influencer_id": "sinsa",
+          "recommendation_type": "hold",
+          "reasoning": "증시 펀드 가동 기대와 공매도 세력의 커버링으로 인한 상승 가능성이 있다. 하드웨어 투자 지속으로 AI 칩 수요 증대가 예상되며, 엔트로픽의 소프트웨어 개발 속도 조절이 하드웨어 투자 수요를 오히려 증가시킬 것으로 분석된다. 다만 아직 증시 펀드의 최종 결정이 나지 않았고 국정 청문회 등 정치적 리스크가 남아있다.",
+          "reasoning_en": "The stock could rise due to anticipated government market fund activation and short-covering by bears. Continued hardware investment is expected to drive AI chip demand, and Anthropic's software development pace modulation is seen as likely to further increase hardware investment needs. However, the government market fund's final decision remains pending, and political risks such as parliamentary hearings persist.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=gmxVoFm2hm4",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 374500.0,
+            "all_time_high_date": "2026-06-19",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:50.463240Z"
+          }
+        },
+        {
+          "stock_name": "삼성전자",
+          "stock_name_en": "Samsung Electronics Co., Ltd.",
+          "stock_code": "005930",
+          "market": "KOSPI",
+          "sector": "전자제품",
+          "influencer_name": "신사임당",
+          "influencer_id": "sinsa",
+          "recommendation_type": "hold",
+          "reasoning": "외국인들의 지속적인 매수 세디로 평균 단가를 형성했으며, 현재 주가가 외국인들의 평균 단가 수준에 도달한 상태입니다. 외국인들이 더 이상 매도하지 않는 모습을 보이고 있으며, 엔스로픽의 긍정적 뉴스로 인한 시장 심리 개선이 반도체 산업에 호재로 작용할 가능성이 있습니다. 다만 여전히 추가 상승 여력에 대한 명확한 근거가 제시되지 않아 현 수준에서의 보유를 권장합니다.",
+          "reasoning_en": "Foreign investors have formed an average purchase price through sustained buying, and the current stock price has reached their average cost level. Foreign investors show no signs of further selling, and positive news from Anthropic may improve market sentiment and potentially benefit the semiconductor industry. However, without clear evidence of additional upside potential, holding at current levels is recommended.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=bmZblDDuZOc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 374500.0,
+            "all_time_high_date": "2026-06-19",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:50.463240Z"
+          }
+        },
+        {
+          "stock_name": "SK하이닉스",
+          "stock_name_en": "SK hynix Inc.",
+          "stock_code": "000660",
+          "market": "KOSPI",
+          "sector": "반도체",
+          "influencer_name": "신사임당",
+          "influencer_id": "sinsa",
+          "recommendation_type": "hold",
+          "reasoning": "현재 주가가 외국인들의 평균 단가보다 하락한 상태로 손실 상태에 있으며, 외국인들도 추가 매수에 적극적이지 않은 것으로 보입니다. 영상에서 명시적으로 현재 상태에서 추가 매도를 권유하지 않고 있으나, 명확한 상승 근거도 제시되지 않았습니다. 시장 심리 개선과 반도체 산업 전반의 긍정 신호를 기다리며 현 수준에서의 보유 판단을 권장합니다.",
+          "reasoning_en": "The current stock price has fallen below foreign investors' average cost basis, putting them in losses, and foreign investors show no strong appetite for additional buying. While the video does not explicitly recommend further selling at current levels, neither does it present clear grounds for appreciation. The recommendation is to hold at current levels while awaiting improvements in market sentiment and positive signals from the semiconductor industry broadly.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=bmZblDDuZOc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 2987000.0,
+            "all_time_high_date": "2026-06-25",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:52.120725Z"
           }
         },
         {
@@ -409,7 +670,7 @@
             "all_time_high_date": "2026-10-06",
             "gap_from_high_pct": null,
             "currency": "USD",
-            "fetched_at": "2026-12-01T01:32:45.162632Z"
+            "fetched_at": "2026-12-01T05:32:54.257588Z"
           }
         },
         {
@@ -432,7 +693,7 @@
             "all_time_high_date": "2026-06-25",
             "gap_from_high_pct": null,
             "currency": "USD",
-            "fetched_at": "2026-12-01T01:32:45.671131Z"
+            "fetched_at": "2026-12-01T05:32:54.812194Z"
           }
         },
         {
@@ -448,7 +709,15 @@
           "reasoning_en": null,
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=zWOYUyjpZrE",
-          "price_info": null
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 294.3,
+            "all_time_high_date": "2026-06-22",
+            "gap_from_high_pct": null,
+            "currency": "USD",
+            "fetched_at": "2026-12-01T05:32:55.571623Z"
+          }
         },
         {
           "stock_name": "NVIDIA",
@@ -470,7 +739,76 @@
             "all_time_high_date": "2026-10-06",
             "gap_from_high_pct": null,
             "currency": "USD",
-            "fetched_at": "2026-12-01T01:32:45.162632Z"
+            "fetched_at": "2026-12-01T05:32:54.257588Z"
+          }
+        },
+        {
+          "stock_name": "NVIDIA",
+          "stock_name_en": "NVIDIA",
+          "stock_code": "NVDA",
+          "market": "NASDAQ",
+          "sector": "AI/반도체",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "mention_only",
+          "reasoning": "청문회 문제로 언급되었으나, 양자컴퓨터 관련 AI 기술 재평가로 긍정적 흐름 중. 그러나 단순 언급 수준.",
+          "reasoning_en": null,
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=c52Ix-Hpglc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 243.37,
+            "all_time_high_date": "2026-10-06",
+            "gap_from_high_pct": null,
+            "currency": "USD",
+            "fetched_at": "2026-12-01T05:32:54.257588Z"
+          }
+        },
+        {
+          "stock_name": "Tesla",
+          "stock_name_en": "Tesla",
+          "stock_code": "TSLA",
+          "market": "NASDAQ",
+          "sector": "전기차/AI",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "mention_only",
+          "reasoning": "스페이스X 합병 뉴스로 인해 관련 한국 종목(수소연료전지 등)이 오르고 있다고 언급. 간접적 호재.",
+          "reasoning_en": null,
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=c52Ix-Hpglc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 498.83,
+            "all_time_high_date": "2025-12-22",
+            "gap_from_high_pct": null,
+            "currency": "USD",
+            "fetched_at": "2026-12-01T05:33:03.864642Z"
+          }
+        },
+        {
+          "stock_name": "두산퓨얼셀",
+          "stock_name_en": "Doosan Fuel Cell Co., Ltd.",
+          "stock_code": "336260",
+          "market": "KOSPI",
+          "sector": "2차전지",
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "mention_only",
+          "reasoning": "테슬라-스페이스X 합병 관련 수소연료전지 관심 상승으로 오르고 있다고 언급. 단순 시장 현상 설명 수준.",
+          "reasoning_en": "The stock is rising due to increased interest in hydrogen fuel cells amid speculation about a potential Tesla-SpaceX merger. This represents a straightforward observation of market sentiment rather than fundamental analysis.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=c52Ix-Hpglc",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 108900.0,
+            "all_time_high_date": "2026-05-28",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:33:03.927200Z"
           }
         },
         {
@@ -483,7 +821,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "mention_only",
           "reasoning": "지난주 금요일 쇼트커버링으로 급등했으나, 현재는 반도체 섹터 중에서도 상대적으로 약세를 보이고 있습니다. SK하이닉스에 비해 1% 정도만 상승 중이며, 주식 시장의 넓은 맥락에서 긍정적 추진력이 약한 상태입니다. 단순 언급으로 특정 추천 의견은 없습니다.",
-          "reasoning_en": "The stock surged last Friday due to short covering, but it is currently showing relative weakness within the semiconductor sector. It is rising only about 1% compared to SK Hynix, and lacks strong positive momentum in the broader market context. No specific recommendation is made based solely on this mention.",
+          "reasoning_en": "The stock surged last Friday due to short covering, but is currently showing relative weakness within the semiconductor sector. It is rising only about 1% compared to SK Hynix, and lacks strong positive momentum in the broader market context. No specific recommendation is being made based on this mention.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=TJCjfyqGtaY",
           "price_info": {
@@ -493,7 +831,7 @@
             "all_time_high_date": "2026-06-19",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:41.193781Z"
+            "fetched_at": "2026-12-01T05:32:50.463240Z"
           }
         },
         {
@@ -506,7 +844,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "mention_only",
           "reasoning": "어제 약 10% 근처까지 상승한 변압기 관련 종목입니다. AI 인프라 구축과 미국의 노후 전력망 교체 수요로 인한 장기 성장성이 있으나, 수주에서 매출 인식까지 매우 긴 시간(10년 이상)이 소요되며, 관세 문제 등 여러 리스크 요인이 있어 단순 언급 수준입니다.",
-          "reasoning_en": "This is a transformer-related stock that rose nearly 10% yesterday. While it has long-term growth potential driven by AI infrastructure buildout and U.S. aging power grid replacement demand, revenue recognition takes an extremely long time—over 10 years from order to sales recognition—and faces multiple risks including tariff issues, warranting only cautious consideration.",
+          "reasoning_en": "This is a transformer-related stock that rose about 10% yesterday. While it has long-term growth potential driven by AI infrastructure buildout and U.S. aging power grid replacement needs, there are significant headwinds: the revenue recognition cycle from order to fulfillment exceeds 10 years, and multiple risk factors including tariff concerns exist. This warrants mention but caution.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=TJCjfyqGtaY",
           "price_info": {
@@ -516,7 +854,7 @@
             "all_time_high_date": "2026-05-07",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:57.180096Z"
+            "fetched_at": "2026-12-01T05:33:22.285575Z"
           }
         },
         {
@@ -529,7 +867,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "mention_only",
           "reasoning": "변압기 관련 종목으로 어제 약 10% 근처 상승했습니다. AI 인프라와 전력망 현대화 수요에 의존하고 있으나, 제조 납기 지연, 관세 불확실성, 그리고 초기 수주 대비 실적 인식의 긴 시차 등의 위험요소가 있어 중립적 언급에 그칩니다.",
-          "reasoning_en": "A transformer-related stock rose approximately 10% yesterday, driven by demand from AI infrastructure and power grid modernization. However, the outlook remains neutral due to material risks including manufacturing delivery delays, tariff uncertainties, and extended time lags between initial orders and actual revenue recognition.",
+          "reasoning_en": "The transformer-related stock rose approximately 10% yesterday. While it benefits from AI infrastructure and power grid modernization demand, there are notable risks including manufacturing delivery delays, tariff uncertainty, and a significant time lag between initial orders and earnings recognition, warranting a neutral stance.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=TJCjfyqGtaY",
           "price_info": {
@@ -539,7 +877,7 @@
             "all_time_high_date": "2026-05-07",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:32:59.424941Z"
+            "fetched_at": "2026-12-01T05:33:24.537917Z"
           }
         },
         {
@@ -552,7 +890,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "mention_only",
           "reasoning": "변압기 관련 LS 세 종목 중 하나로, 어제 약 10% 근처 상승했습니다. 미국의 전력망 현대화 수요와 AI 인프라 구축의 간접 수혜자이지만, 장기 프로젝트 특성상 매출 인식 시간 지연과 시장 심리 변화의 영향을 많이 받는 등 불확실성이 높습니다.",
-          "reasoning_en": "One of three LS transformer-related stocks that rose approximately 10% yesterday. While it stands to benefit indirectly from U.S. power grid modernization demand and AI infrastructure buildout, it faces high uncertainty due to lengthy project timelines that delay revenue recognition and significant exposure to shifts in market sentiment.",
+          "reasoning_en": "One of three LS transformer-related stocks that rose approximately 10% yesterday. While it stands to benefit indirectly from U.S. power grid modernization and AI infrastructure development, the company faces high uncertainty due to long-term project timelines that delay revenue recognition and significant exposure to shifts in market sentiment.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=TJCjfyqGtaY",
           "price_info": {
@@ -562,7 +900,7 @@
             "all_time_high_date": "2026-05-26",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:33:01.354017Z"
+            "fetched_at": "2026-12-01T05:33:26.332018Z"
           }
         },
         {
@@ -575,7 +913,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "mention_only",
           "reasoning": "조선방산 관련 기업으로 오늘 거래에서 오랜만에 상단에 이름을 올리고 있습니다. 현재 시장에서 주목받는 중이나, 명시적인 투자 근거는 제시되지 않았습니다.",
-          "reasoning_en": "As a defense-industry-related company, it has appeared at the top of trading activity today after a long time. While it is currently receiving market attention, no explicit investment rationale has been presented.",
+          "reasoning_en": "As a defense-industry-related company, it has appeared at the top of trading activity today after a long time. It is currently receiving attention in the market, but no explicit investment rationale has been presented.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=QPFLEYNXR_k",
           "price_info": {
@@ -585,7 +923,7 @@
             "all_time_high_date": "2026-04-23",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:33:15.552949Z"
+            "fetched_at": "2026-12-01T05:33:40.905407Z"
           }
         },
         {
@@ -598,7 +936,7 @@
           "influencer_id": "sambro",
           "recommendation_type": "mention_only",
           "reasoning": "에너지 인프라 관련 기업으로 비화텍, 블루에너지 등과 함께 연동되어 급등하고 있습니다. 연료전지 및 에너지 솔루션 시장의 성장에 수혜할 것으로 예상되나, 명시적인 투자 의견은 없습니다.",
-          "reasoning_en": "The company moves in tandem with energy infrastructure peers like Bihwatech and Blue Energy, experiencing sharp gains. It is expected to benefit from growth in the fuel cell and energy solutions market, though no explicit investment opinion is provided.",
+          "reasoning_en": "The company is moving in tandem with other energy infrastructure firms like Biohytech and Blue Energy, experiencing sharp gains. It is expected to benefit from growth in the fuel cell and energy solutions market, though no explicit investment opinion is stated.",
           "target_price": null,
           "content_url": "https://www.youtube.com/watch?v=QPFLEYNXR_k",
           "price_info": {
@@ -608,7 +946,76 @@
             "all_time_high_date": "2026-05-04",
             "gap_from_high_pct": null,
             "currency": "KRW",
-            "fetched_at": "2026-12-01T01:33:17.806689Z"
+            "fetched_at": "2026-12-01T05:33:43.158030Z"
+          }
+        },
+        {
+          "stock_name": "메리츠금융지주",
+          "stock_name_en": "Meritz Financial Group Inc.",
+          "stock_code": "138040",
+          "market": "KOSPI",
+          "sector": "금융/투자",
+          "influencer_name": "삼프로TV",
+          "influencer_id": "sambro",
+          "recommendation_type": "mention_only",
+          "reasoning": "메리츠금융지주는 영상의 배경이 되는 회사로서 단순 언급되었습니다. 경영진의 기업지배구조 개선 의지와 주주 중심주의 철학이 긍정적 신호이나, 구체적인 실적 개선, 주가 목표, 투자 시점에 대한 명시적 추천은 없습니다. 다만 대주주 체계에서의 투명성 강화와 주주 권리 개선 정책은 중기적으로 소수 주주 보호 측면에서 긍정적 요소로 평가할 수 있습니다.",
+          "reasoning_en": "Meritz Financial Holdings was mentioned only as background context in the video. While management's commitment to improving corporate governance and shareholder-centric philosophy signals a positive direction, there are no explicit recommendations regarding earnings improvement, price targets, or timing of investment. However, enhanced transparency in the controlling shareholder structure and improved shareholder rights policies may be viewed positively for minority shareholder protection over the medium term.",
+          "target_price": null,
+          "content_url": "https://www.youtube.com/watch?v=oaRIPGVLuuE",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 149800.0,
+            "all_time_high_date": "2026-02-20",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:33:45.404497Z"
+          }
+        },
+        {
+          "stock_name": "SK하이닉스",
+          "stock_name_en": "SK hynix Inc.",
+          "stock_code": "000660",
+          "market": "KOSPI",
+          "sector": "반도체",
+          "influencer_name": "삼프로TV",
+          "influencer_id": "sambro",
+          "recommendation_type": "mention_only",
+          "reasoning": "영상에서 하이닉스는 암호화폐 시장과 유사한 사이클을 보이는 사례로 언급되었습니다. 300만 원대에서 매수한 투자자들이 현재 130만 원대에서의 가치 회복을 경험하고 있으며, 이는 시장의 극단적 하락과 회복 과정을 보여주는 사례입니다. 단순 비교 사례로 활용되었으므로 직접적인 투자 추천은 아니며, 시장 사이클에 대한 설명 맥락에서만 언급되었습니다.",
+          "reasoning_en": "SK Hynix was cited as an example of exhibiting cyclical patterns similar to cryptocurrency markets. Investors who purchased at the 3 million won level are experiencing value recovery at the current 130 million won level, illustrating the market's extreme downturns and recovery processes. This was presented as a comparative example only and does not constitute direct investment recommendation; it was mentioned solely within the context of explaining market cycles.",
+          "target_price": 130.0,
+          "content_url": "https://www.youtube.com/watch?v=FRyXRNo4jSA",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 2987000.0,
+            "all_time_high_date": "2026-06-25",
+            "gap_from_high_pct": null,
+            "currency": "KRW",
+            "fetched_at": "2026-12-01T05:32:52.120725Z"
+          }
+        },
+        {
+          "stock_name": "MicroStrategy",
+          "stock_name_en": "MicroStrategy",
+          "stock_code": "MSTR",
+          "market": "NASDAQ",
+          "sector": "소프트웨어",
+          "influencer_name": "삼프로TV",
+          "influencer_id": "sambro",
+          "recommendation_type": "negative",
+          "reasoning": "MSCI 지수 편출로 인한 기계적 매도 압력 발생(약 28억 달러)으로 주가가 전일 대비 약 2% 하락했습니다. 지수 편출은 장기적으로 추적 자금의 지속적인 매도 압력을 야기할 수 있습니다. 더 중요하게는 마이크로스트래티지가 MSCI에서 제외됨에 따라 향후 비트코인 매입 지속 여부에 대한 시장 우려가 확산되고 있으며, 현금 확보 필요 시 보유 비트코인 매도 가능성도 제기되고 있습니다. 이는 비트코인 시장 전체에 부정적 영향을 미칠 수 있는 요인입니다.",
+          "reasoning_en": null,
+          "target_price": 79.0,
+          "content_url": "https://www.youtube.com/watch?v=3WlPV6TVrSM",
+          "price_info": {
+            "current_price": null,
+            "current_price_date": null,
+            "all_time_high": 543.0,
+            "all_time_high_date": "2024-11-21",
+            "gap_from_high_pct": null,
+            "currency": "USD",
+            "fetched_at": "2026-12-01T05:33:48.021516Z"
           }
         }
       ]
