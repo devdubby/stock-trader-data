@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source": "naver_stock_json",
-  "generated_at": "2026-12-01T00:10:08.217Z",
+  "generated_at": "2026-12-01T01:10:06.477Z",
   "market_timezone": "Asia/Seoul",
   "trade_date": "2026-12-01",
-  "basis_label": "09:10 기준",
+  "basis_label": "10:10 기준",
   "update_policy": {
     "job_interval": "hourly",
     "stock_sections": "weekdays 09:00-15:40 KST only",
@@ -20,46 +20,66 @@
       "items": [
         {
           "rank": 1,
-          "stock_name": "대원",
-          "stock_code": "007680",
+          "stock_name": "에이전트AI",
+          "stock_code": "060900",
           "market_scope": "KRX",
-          "price": 3470,
-          "change": 800,
-          "change_text": "상한가 800",
-          "change_pct": 29.96,
+          "price": 1933,
+          "change": 446,
+          "change_text": "상한가 446",
+          "change_pct": 29.99,
           "tone": "up",
-          "volume": 138062,
-          "open_price": 3185,
-          "high_price": 3470,
-          "market_cap": 45882000000,
+          "volume": 484088,
+          "open_price": 1619,
+          "high_price": 1933,
+          "market_cap": 12649000000,
           "per": null,
-          "roe": -2.99,
-          "naver_url": "https://stock.naver.com/domestic/stock/007680/price",
-          "stock_name_en": "DAEWON",
+          "roe": -47.13,
+          "naver_url": "https://stock.naver.com/domestic/stock/060900/price",
+          "stock_name_en": "Agent AI",
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
           "rank": 2,
-          "stock_name": "티앤이코리아",
-          "stock_code": "0053F0",
+          "stock_name": "유니온머티리얼",
+          "stock_code": "047400",
           "market_scope": "KRX",
-          "price": 19920,
-          "change": 4590,
-          "change_text": "상한가 4,590",
-          "change_pct": 29.94,
+          "price": 3230,
+          "change": 745,
+          "change_text": "상한가 745",
+          "change_pct": 29.98,
           "tone": "up",
-          "volume": 339866,
-          "open_price": 19920,
-          "high_price": 19920,
-          "market_cap": 226113000000,
+          "volume": 125046,
+          "open_price": 2510,
+          "high_price": 3230,
+          "market_cap": 27132000000,
           "per": null,
-          "roe": 204.58,
-          "naver_url": "https://stock.naver.com/domestic/stock/0053F0/price",
-          "stock_name_en": "TNE Korea",
+          "roe": 14.04,
+          "naver_url": "https://stock.naver.com/domestic/stock/047400/price",
+          "stock_name_en": "UNIONMaterials",
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
           "rank": 3,
+          "stock_name": "하나에어로",
+          "stock_code": "271160",
+          "market_scope": "KRX",
+          "price": 6940,
+          "change": 1600,
+          "change_text": "상한가 1,600",
+          "change_pct": 29.96,
+          "tone": "up",
+          "volume": 5245632,
+          "open_price": 5450,
+          "high_price": 6940,
+          "market_cap": 123045000000,
+          "per": null,
+          "roe": 17.4,
+          "naver_url": "https://stock.naver.com/domestic/stock/271160/price",
+          "stock_name_en": "HAD",
+          "stock_name_en_source": "krx_global_listed_company"
+        },
+        {
+          "rank": 4,
           "stock_name": "세림B&G",
           "stock_code": "340440",
           "market_scope": "KRX",
@@ -68,7 +88,7 @@
           "change_text": "상한가 700",
           "change_pct": 29.91,
           "tone": "up",
-          "volume": 50146,
+          "volume": 52016,
           "open_price": 3040,
           "high_price": 3040,
           "market_cap": 17254000000,
@@ -79,7 +99,7 @@
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "stock_name": "SG글로벌",
           "stock_code": "001380",
           "market_scope": "KRX",
@@ -88,7 +108,7 @@
           "change_text": "상한가 210",
           "change_pct": 29.87,
           "tone": "up",
-          "volume": 210280,
+          "volume": 248045,
           "open_price": 913,
           "high_price": 913,
           "market_cap": 20526000000,
@@ -99,123 +119,103 @@
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
-          "rank": 5,
-          "stock_name": "아모센스",
-          "stock_code": "357580",
-          "market_scope": "KRX",
-          "price": 6205,
-          "change": 1175,
-          "change_text": "상승 1,175",
-          "change_pct": 23.36,
-          "tone": "up",
-          "volume": 389964,
-          "open_price": 6090,
-          "high_price": 6530,
-          "market_cap": 73155000000,
-          "per": null,
-          "roe": 1.17,
-          "naver_url": "https://stock.naver.com/domestic/stock/357580/price",
-          "stock_name_en": "Amosense",
-          "stock_name_en_source": "krx_global_listed_company"
-        },
-        {
           "rank": 6,
-          "stock_name": "에이전트AI",
-          "stock_code": "060900",
+          "stock_name": "앱튼",
+          "stock_code": "270520",
           "market_scope": "KRX",
-          "price": 1831,
-          "change": 344,
-          "change_text": "상승 344",
-          "change_pct": 23.13,
+          "price": 375,
+          "change": 86,
+          "change_text": "상한가 86",
+          "change_pct": 29.76,
           "tone": "up",
-          "volume": 182574,
-          "open_price": 1619,
-          "high_price": 1920,
-          "market_cap": 11981000000,
+          "volume": 6481575,
+          "open_price": 303,
+          "high_price": 375,
+          "market_cap": 15010000000,
           "per": null,
-          "roe": -47.13,
-          "naver_url": "https://stock.naver.com/domestic/stock/060900/price",
-          "stock_name_en": "Agent AI",
+          "roe": -26.69,
+          "naver_url": "https://stock.naver.com/domestic/stock/270520/price",
+          "stock_name_en": "APTN",
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
           "rank": 7,
-          "stock_name": "비나텍",
-          "stock_code": "126340",
+          "stock_name": "대원",
+          "stock_code": "007680",
           "market_scope": "KRX",
-          "price": 115600,
-          "change": 20400,
-          "change_text": "상승 20,400",
-          "change_pct": 21.43,
+          "price": 3430,
+          "change": 760,
+          "change_text": "상승 760",
+          "change_pct": 28.46,
           "tone": "up",
-          "volume": 85982,
-          "open_price": 122000,
-          "high_price": 122000,
-          "market_cap": 830055000000,
+          "volume": 393480,
+          "open_price": 3185,
+          "high_price": 3470,
+          "market_cap": 45353000000,
           "per": null,
-          "roe": -7.14,
-          "naver_url": "https://stock.naver.com/domestic/stock/126340/price",
-          "stock_name_en": "VINATECH",
+          "roe": -2.99,
+          "naver_url": "https://stock.naver.com/domestic/stock/007680/price",
+          "stock_name_en": "DAEWON",
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
           "rank": 8,
-          "stock_name": "웹스",
-          "stock_code": "196700",
+          "stock_name": "케이지에이",
+          "stock_code": "455180",
           "market_scope": "KRX",
-          "price": 1251,
-          "change": 218,
-          "change_text": "상승 218",
-          "change_pct": 21.1,
+          "price": 809,
+          "change": 178,
+          "change_text": "상승 178",
+          "change_pct": 28.21,
           "tone": "up",
-          "volume": 264821,
-          "open_price": 1050,
-          "high_price": 1290,
-          "market_cap": 17969000000,
-          "per": 5.46,
-          "roe": 10.59,
-          "naver_url": "https://stock.naver.com/domestic/stock/196700/price",
-          "stock_name_en": "WAPS",
+          "volume": 523242,
+          "open_price": 663,
+          "high_price": 815,
+          "market_cap": 11899000000,
+          "per": null,
+          "roe": -29.12,
+          "naver_url": "https://stock.naver.com/domestic/stock/455180/price",
+          "stock_name_en": "KGA",
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
           "rank": 9,
-          "stock_name": "하나에어로",
-          "stock_code": "271160",
+          "stock_name": "아이로보틱스",
+          "stock_code": "066430",
           "market_scope": "KRX",
-          "price": 6320,
-          "change": 980,
-          "change_text": "상승 980",
-          "change_pct": 18.35,
+          "price": 2180,
+          "change": 473,
+          "change_text": "상승 473",
+          "change_pct": 27.71,
           "tone": "up",
-          "volume": 2283996,
-          "open_price": 5450,
-          "high_price": 6370,
-          "market_cap": 112053000000,
+          "volume": 8470504,
+          "open_price": 1708,
+          "high_price": 2215,
+          "market_cap": 85354000000,
           "per": null,
-          "roe": 17.4,
-          "naver_url": "https://stock.naver.com/domestic/stock/271160/price",
-          "stock_name_en": "HAD",
+          "roe": 3.93,
+          "naver_url": "https://stock.naver.com/domestic/stock/066430/price",
+          "stock_name_en": "I-ROBOTICS",
           "stock_name_en_source": "krx_global_listed_company"
         },
         {
           "rank": 10,
-          "stock_name": "디티에스",
-          "stock_code": "0015M0",
+          "stock_name": "프롬바이오",
+          "stock_code": "377220",
           "market_scope": "KRX",
-          "price": 9910,
-          "change": 1480,
-          "change_text": "상승 1,480",
-          "change_pct": 17.56,
+          "price": 1711,
+          "change": 331,
+          "change_text": "상승 331",
+          "change_pct": 23.99,
           "tone": "up",
-          "volume": 139778,
-          "open_price": 8650,
-          "high_price": 10300,
-          "market_cap": 147477000000,
-          "per": 6.37,
-          "roe": 22.5,
-          "naver_url": "https://stock.naver.com/domestic/stock/0015M0/price",
-          "stock_name_en": "DTS",
+          "volume": 230115,
+          "open_price": 1401,
+          "high_price": 1783,
+          "market_cap": 9687000000,
+          "per": null,
+          "roe": -57.38,
+          "naver_url": "https://stock.naver.com/domestic/stock/377220/price",
+          "stock_name_en": "From Bio",
           "stock_name_en_source": "krx_global_listed_company"
         }
       ]
@@ -228,36 +228,13 @@
       "items": [
         {
           "rank": 1,
-          "theme_name": "고체산화물 연료전지(SOFC)",
-          "theme_no": "559",
-          "change_pct": 8.63,
-          "three_day_avg_pct": null,
-          "up_count": 14,
-          "flat_count": 0,
-          "down_count": 1,
-          "leaders": [
-            {
-              "stock_name": "아모센스",
-              "stock_code": "357580",
-              "naver_url": "https://stock.naver.com/domestic/stock/357580/price"
-            },
-            {
-              "stock_name": "비나텍",
-              "stock_code": "126340",
-              "naver_url": "https://stock.naver.com/domestic/stock/126340/price"
-            }
-          ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/1?no=559"
-        },
-        {
-          "rank": 2,
           "theme_name": "딥페이크(deepfake)",
           "theme_no": "566",
-          "change_pct": 7.58,
+          "change_pct": 6.5,
           "three_day_avg_pct": null,
-          "up_count": 12,
+          "up_count": 9,
           "flat_count": 0,
-          "down_count": 2,
+          "down_count": 5,
           "leaders": [
             {
               "stock_name": "아이씨티케이",
@@ -270,85 +247,62 @@
               "naver_url": "https://stock.naver.com/domestic/stock/443670/price"
             }
           ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/2?no=566"
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/1?no=566"
         },
         {
-          "rank": 3,
-          "theme_name": "핵융합에너지",
-          "theme_no": "187",
-          "change_pct": 4.21,
-          "three_day_avg_pct": null,
-          "up_count": 7,
-          "flat_count": 0,
-          "down_count": 1,
-          "leaders": [
-            {
-              "stock_name": "두산에너빌리티",
-              "stock_code": "034020",
-              "naver_url": "https://stock.naver.com/domestic/stock/034020/price"
-            },
-            {
-              "stock_name": "삼화콘덴서",
-              "stock_code": "001820",
-              "naver_url": "https://stock.naver.com/domestic/stock/001820/price"
-            }
-          ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/3?no=187"
-        },
-        {
-          "rank": 4,
-          "theme_name": "의료AI",
-          "theme_no": "543",
-          "change_pct": 3.91,
-          "three_day_avg_pct": null,
-          "up_count": 23,
-          "flat_count": 1,
-          "down_count": 4,
-          "leaders": [
-            {
-              "stock_name": "뷰노",
-              "stock_code": "338220",
-              "naver_url": "https://stock.naver.com/domestic/stock/338220/price"
-            },
-            {
-              "stock_name": "루닛",
-              "stock_code": "328130",
-              "naver_url": "https://stock.naver.com/domestic/stock/328130/price"
-            }
-          ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/4?no=543"
-        },
-        {
-          "rank": 5,
-          "theme_name": "리비안(RIVIAN)",
-          "theme_no": "501",
-          "change_pct": 3.9,
-          "three_day_avg_pct": null,
-          "up_count": 15,
-          "flat_count": 2,
-          "down_count": 4,
-          "leaders": [
-            {
-              "stock_name": "상신이디피",
-              "stock_code": "091580",
-              "naver_url": "https://stock.naver.com/domestic/stock/091580/price"
-            },
-            {
-              "stock_name": "삼성SDI",
-              "stock_code": "006400",
-              "naver_url": "https://stock.naver.com/domestic/stock/006400/price"
-            }
-          ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/5?no=501"
-        },
-        {
-          "rank": 6,
-          "theme_name": "초전도체",
-          "theme_no": "537",
-          "change_pct": 3.79,
+          "rank": 2,
+          "theme_name": "고체산화물 연료전지(SOFC)",
+          "theme_no": "559",
+          "change_pct": 5.87,
           "three_day_avg_pct": null,
           "up_count": 13,
           "flat_count": 0,
+          "down_count": 2,
+          "leaders": [
+            {
+              "stock_name": "아모센스",
+              "stock_code": "357580",
+              "naver_url": "https://stock.naver.com/domestic/stock/357580/price"
+            },
+            {
+              "stock_name": "비나텍",
+              "stock_code": "126340",
+              "naver_url": "https://stock.naver.com/domestic/stock/126340/price"
+            }
+          ],
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/2?no=559"
+        },
+        {
+          "rank": 3,
+          "theme_name": "생명보험",
+          "theme_no": "283",
+          "change_pct": 4.64,
+          "three_day_avg_pct": null,
+          "up_count": 4,
+          "flat_count": 0,
+          "down_count": 0,
+          "leaders": [
+            {
+              "stock_name": "미래에셋생명",
+              "stock_code": "085620",
+              "naver_url": "https://stock.naver.com/domestic/stock/085620/price"
+            },
+            {
+              "stock_name": "삼성생명",
+              "stock_code": "032830",
+              "naver_url": "https://stock.naver.com/domestic/stock/032830/price"
+            }
+          ],
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/3?no=283"
+        },
+        {
+          "rank": 4,
+          "theme_name": "초전도체",
+          "theme_no": "537",
+          "change_pct": 4.24,
+          "three_day_avg_pct": null,
+          "up_count": 12,
+          "flat_count": 1,
           "down_count": 2,
           "leaders": [
             {
@@ -362,63 +316,86 @@
               "naver_url": "https://stock.naver.com/domestic/stock/294630/price"
             }
           ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/6?no=537"
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/4?no=537"
+        },
+        {
+          "rank": 5,
+          "theme_name": "조림사업",
+          "theme_no": "400",
+          "change_pct": 3.93,
+          "three_day_avg_pct": null,
+          "up_count": 4,
+          "flat_count": 0,
+          "down_count": 7,
+          "leaders": [
+            {
+              "stock_name": "SK",
+              "stock_code": "034730",
+              "naver_url": "https://stock.naver.com/domestic/stock/034730/price"
+            },
+            {
+              "stock_name": "동신건설",
+              "stock_code": "025950",
+              "naver_url": "https://stock.naver.com/domestic/stock/025950/price"
+            }
+          ],
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/5?no=400"
+        },
+        {
+          "rank": 6,
+          "theme_name": "페라이트",
+          "theme_no": "534",
+          "change_pct": 3.83,
+          "three_day_avg_pct": null,
+          "up_count": 9,
+          "flat_count": 2,
+          "down_count": 3,
+          "leaders": [
+            {
+              "stock_name": "유니온머티리얼",
+              "stock_code": "047400",
+              "naver_url": "https://stock.naver.com/domestic/stock/047400/price"
+            },
+            {
+              "stock_name": "아모센스",
+              "stock_code": "357580",
+              "naver_url": "https://stock.naver.com/domestic/stock/357580/price"
+            }
+          ],
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/6?no=534"
         },
         {
           "rank": 7,
-          "theme_name": "국내 상장 중국기업",
-          "theme_no": "228",
-          "change_pct": 3.51,
+          "theme_name": "핵융합에너지",
+          "theme_no": "187",
+          "change_pct": 3.72,
           "three_day_avg_pct": null,
-          "up_count": 9,
+          "up_count": 7,
           "flat_count": 0,
           "down_count": 1,
           "leaders": [
-            {
-              "stock_name": "GRT",
-              "stock_code": "900290",
-              "naver_url": "https://stock.naver.com/domestic/stock/900290/price"
-            },
-            {
-              "stock_name": "딥커머스",
-              "stock_code": "900110",
-              "naver_url": "https://stock.naver.com/domestic/stock/900110/price"
-            }
-          ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/7?no=228"
-        },
-        {
-          "rank": 8,
-          "theme_name": "원자력발전소 해체",
-          "theme_no": "401",
-          "change_pct": 3.43,
-          "three_day_avg_pct": null,
-          "up_count": 13,
-          "flat_count": 0,
-          "down_count": 2,
-          "leaders": [
-            {
-              "stock_name": "원일티엔아이",
-              "stock_code": "136150",
-              "naver_url": "https://stock.naver.com/domestic/stock/136150/price"
-            },
             {
               "stock_name": "두산에너빌리티",
               "stock_code": "034020",
               "naver_url": "https://stock.naver.com/domestic/stock/034020/price"
+            },
+            {
+              "stock_name": "일진파워",
+              "stock_code": "094820",
+              "naver_url": "https://stock.naver.com/domestic/stock/094820/price"
             }
           ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/8?no=401"
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/7?no=187"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "theme_name": "스마트그리드(지능형전력망)",
           "theme_no": "229",
-          "change_pct": 3.38,
+          "change_pct": 3.56,
           "three_day_avg_pct": null,
-          "up_count": 16,
-          "flat_count": 2,
-          "down_count": 1,
+          "up_count": 12,
+          "flat_count": 0,
+          "down_count": 7,
           "leaders": [
             {
               "stock_name": "아모그린텍",
@@ -431,30 +408,53 @@
               "naver_url": "https://stock.naver.com/domestic/stock/010120/price"
             }
           ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/9?no=229"
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/8?no=229"
+        },
+        {
+          "rank": 9,
+          "theme_name": "2026 하반기 신규상장",
+          "theme_no": "615",
+          "change_pct": 3.46,
+          "three_day_avg_pct": null,
+          "up_count": 30,
+          "flat_count": 2,
+          "down_count": 11,
+          "leaders": [
+            {
+              "stock_name": "하나에어로",
+              "stock_code": "271160",
+              "naver_url": "https://stock.naver.com/domestic/stock/271160/price"
+            },
+            {
+              "stock_name": "티앤이코리아",
+              "stock_code": "0053F0",
+              "naver_url": "https://stock.naver.com/domestic/stock/0053F0/price"
+            }
+          ],
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/9?no=615"
         },
         {
           "rank": 10,
-          "theme_name": "조선",
-          "theme_no": "30",
-          "change_pct": 3.29,
+          "theme_name": "해저터널(지하화/지하도로 등)",
+          "theme_no": "213",
+          "change_pct": 3.22,
           "three_day_avg_pct": null,
-          "up_count": 6,
-          "flat_count": 0,
+          "up_count": 7,
+          "flat_count": 2,
           "down_count": 0,
           "leaders": [
             {
-              "stock_name": "삼성중공업",
-              "stock_code": "010140",
-              "naver_url": "https://stock.naver.com/domestic/stock/010140/price"
+              "stock_name": "LS",
+              "stock_code": "006260",
+              "naver_url": "https://stock.naver.com/domestic/stock/006260/price"
             },
             {
-              "stock_name": "HJ중공업",
-              "stock_code": "097230",
-              "naver_url": "https://stock.naver.com/domestic/stock/097230/price"
+              "stock_name": "티씨머티리얼즈",
+              "stock_code": "125020",
+              "naver_url": "https://stock.naver.com/domestic/stock/125020/price"
             }
           ],
-          "naver_url": "https://stock.naver.com/market/stock/kr/theme/10?no=30"
+          "naver_url": "https://stock.naver.com/market/stock/kr/theme/10?no=213"
         }
       ]
     }
@@ -466,10 +466,10 @@
         {
           "id": "international_gold",
           "name": "국제 금",
-          "source_date_label": "2026.11.30 17:59",
-          "value": 3631.3,
-          "change": -6.4,
-          "change_text": "하락 6.4",
+          "source_date_label": "2026.11.30 18:59",
+          "value": 3606.5,
+          "change": -31.2,
+          "change_text": "하락 31.2",
           "tone": "down",
           "unit": "USD",
           "source": "뉴욕상품거래소 기준",
@@ -479,10 +479,10 @@
         {
           "id": "domestic_gold",
           "name": "국내 금",
-          "source_date_label": "2026.12.01 09:08",
-          "value": 154560,
-          "change": -1930,
-          "change_text": "하락 1,930",
+          "source_date_label": "2026.12.01 10:07",
+          "value": 154710,
+          "change": -1780,
+          "change_text": "하락 1,780",
           "tone": "down",
           "unit": "KRW",
           "source": "한국거래소 기준",
@@ -493,10 +493,10 @@
       "international": {
         "id": "international_gold",
         "name": "국제 금",
-        "source_date_label": "2026.11.30 17:59",
-        "value": 3631.3,
-        "change": -6.4,
-        "change_text": "하락 6.4",
+        "source_date_label": "2026.11.30 18:59",
+        "value": 3606.5,
+        "change": -31.2,
+        "change_text": "하락 31.2",
         "tone": "down",
         "unit": "USD",
         "source": "뉴욕상품거래소 기준",
@@ -506,10 +506,10 @@
       "domestic": {
         "id": "domestic_gold",
         "name": "국내 금",
-        "source_date_label": "2026.12.01 09:08",
-        "value": 154560,
-        "change": -1930,
-        "change_text": "하락 1,930",
+        "source_date_label": "2026.12.01 10:07",
+        "value": 154710,
+        "change": -1780,
+        "change_text": "하락 1,780",
         "tone": "down",
         "unit": "KRW",
         "source": "한국거래소 기준",
@@ -554,12 +554,12 @@
           "full_name": "니케이 225",
           "symbol": "NII@NI225",
           "country": "일본",
-          "value": 60070.75,
-          "change": 0,
-          "change_pct": 0,
-          "tone": "flat",
-          "source_date_label": "2026.12.01 08:55",
-          "last_updated_at": "2026-12-01T08:55:05+09:00",
+          "value": 59803.38,
+          "change": -267.37,
+          "change_pct": -0.45,
+          "tone": "down",
+          "source_date_label": "2026.12.01 09:55",
+          "last_updated_at": "2026-12-01T09:55:01+09:00",
           "naver_url": "https://stock.naver.com/market/stock/global"
         },
         {
