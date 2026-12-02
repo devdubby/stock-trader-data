@@ -1,39 +1,39 @@
 {
   "schema_version": 1,
   "source": "yahoo_finance_chart",
-  "generated_at": "2026-12-01T06:35:03.371Z",
+  "generated_at": "2026-12-02T00:35:00.786Z",
   "market_timezone": "Asia/Seoul",
-  "trade_date": "2026-12-01",
-  "market_status": "closed_final",
-  "basis_label": "12/1 마감",
-  "delay_label": "마감 지수",
+  "trade_date": "2026-12-02",
+  "market_status": "regular",
+  "basis_label": "09:15 기준",
+  "delay_label": "30분 내 갱신",
   "stale_after_seconds": 2700,
   "items": [
     {
       "id": "KOSPI",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "value": 5278.7,
-      "change": 57.53,
-      "change_pct": 1.1,
-      "previous_close": 5221.17,
-      "regular_market_time": "2026-12-01T15:15:00+09:00",
+      "value": 5417.49,
+      "change": 132.91,
+      "change_pct": 2.52,
+      "previous_close": 5284.58,
+      "regular_market_time": "2026-12-02T09:15:00+09:00",
       "currency": "KRW",
       "tone": "up",
-      "basis_label": "12/1 마감"
+      "basis_label": "09:15 기준"
     },
     {
       "id": "KOSDAQ",
       "name": "KOSDAQ",
       "symbol": "^KQ11",
-      "value": 732.06,
-      "change": -4.49,
-      "change_pct": -0.61,
-      "previous_close": 736.55,
-      "regular_market_time": "2026-12-01T15:15:00+09:00",
+      "value": 745.96,
+      "change": 14.24,
+      "change_pct": 1.95,
+      "previous_close": 731.72,
+      "regular_market_time": "2026-12-02T09:15:00+09:00",
       "currency": "KRW",
-      "tone": "down",
-      "basis_label": "12/1 마감"
+      "tone": "up",
+      "basis_label": "09:15 기준"
     }
   ]
 }
