@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of_date": "2026-12-24",
-  "generated_at": "2026-12-24T14:30:21.597681+00:00",
+  "as_of_date": "2026-12-27",
+  "generated_at": "2026-12-27T14:30:25.220308+00:00",
   "params": {
     "lookback_days": 40,
     "min_days_elapsed": 0,
@@ -15,13 +15,13 @@
     "archive_path": "/Users/bloomit/srv/repos/stock-trader-data/consensus/archive.json"
   },
   "summary": {
-    "mention_events": 4521,
-    "mention_groups": 1633,
-    "raw_candidate_count": 402,
+    "mention_events": 4383,
+    "mention_groups": 1599,
+    "raw_candidate_count": 384,
     "candidate_count": 50,
     "market_counts": {
-      "KOSDAQ": 25,
-      "KOSPI": 18,
+      "KOSDAQ": 26,
+      "KOSPI": 17,
       "NASDAQ": 4,
       "NYSE": 3
     },
@@ -29,13 +29,10 @@
       "hidden_gainer": 50
     },
     "skipped": {
-      "below_min_return": 1230,
-      "price_missing": 1
+      "below_min_return": 1197,
+      "price_missing": 18
     },
     "touched_price_files": [
-      "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-11-14.json",
-      "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-11-15.json",
-      "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-11-16.json",
       "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-11-17.json",
       "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-11-18.json",
       "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-11-19.json",
@@ -73,7 +70,10 @@
       "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-12-21.json",
       "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-12-22.json",
       "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-12-23.json",
-      "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-12-24.json"
+      "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-12-24.json",
+      "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-12-25.json",
+      "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-12-26.json",
+      "/Users/bloomit/srv/repos/stock-trader-data/prices/daily-closes/2026-12-27.json"
     ]
   },
   "candidates": [
@@ -91,7 +91,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 106.94,
-      "days_elapsed": 21,
+      "days_elapsed": 24,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 153.0,
@@ -127,7 +127,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 83.6,
-      "days_elapsed": 27,
+      "days_elapsed": 30,
       "mention_count": 2,
       "bucket": "hidden_gainer",
       "score": 131.32,
@@ -171,7 +171,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 59.85,
-      "days_elapsed": 29,
+      "days_elapsed": 32,
       "mention_count": 2,
       "bucket": "hidden_gainer",
       "score": 102.82,
@@ -215,7 +215,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 63.37,
-      "days_elapsed": 29,
+      "days_elapsed": 32,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 102.04,
@@ -251,7 +251,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 64.66,
-      "days_elapsed": 34,
+      "days_elapsed": 37,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 98.59,
@@ -290,7 +290,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 61.95,
-      "days_elapsed": 29,
+      "days_elapsed": 32,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 95.34,
@@ -329,7 +329,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 59.37,
-      "days_elapsed": 29,
+      "days_elapsed": 32,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 92.24,
@@ -368,7 +368,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 54.72,
-      "days_elapsed": 27,
+      "days_elapsed": 30,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 91.66,
@@ -404,7 +404,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 53.22,
-      "days_elapsed": 36,
+      "days_elapsed": 39,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 89.86,
@@ -440,7 +440,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 48.02,
-      "days_elapsed": 33,
+      "days_elapsed": 36,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 83.62,
@@ -476,7 +476,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 46.9,
-      "days_elapsed": 28,
+      "days_elapsed": 31,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 82.28,
@@ -499,45 +499,6 @@
       ]
     },
     {
-      "candidate_id": "KOSDAQ-277810-2026-11-16",
-      "stock_name": "레인보우로보틱스",
-      "stock_name_en": "Rainbow Robotics Co.,Ltd.",
-      "stock_code": "277810",
-      "market": "KOSDAQ",
-      "sector": "산업재",
-      "mention_date": "2026-11-16",
-      "basis_price": 358500.0,
-      "basis_price_date": "2026-11-16",
-      "latest_close": 537000.0,
-      "latest_close_date": "2026-12-24",
-      "currency": "KRW",
-      "return_pct": 49.79,
-      "days_elapsed": 38,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 80.75,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap",
-        "mention_only"
-      ],
-      "penalties": [
-        "mention_only_penalty"
-      ],
-      "auto_headline": "11월 16일 언급 이후 +49.8%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "한국경제TV",
-          "influencer_id": "hankooktv",
-          "recommendation_type": "mention_only",
-          "content_url": "https://www.youtube.com/watch?v=ytnum62KQAk",
-          "reasoning_excerpt": "코스닥 시장에서 로봇주가 강세를 보이고 있음. 다만 로봇주만으로는 지수 급등까지는 어려움."
-        }
-      ]
-    },
-    {
       "candidate_id": "KOSDAQ-411080-2026-11-25",
       "stock_name": "샌즈랩",
       "stock_name_en": null,
@@ -551,7 +512,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 49.64,
-      "days_elapsed": 29,
+      "days_elapsed": 32,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 80.57,
@@ -590,7 +551,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 43.66,
-      "days_elapsed": 30,
+      "days_elapsed": 33,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 78.39,
@@ -626,7 +587,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 43.43,
-      "days_elapsed": 35,
+      "days_elapsed": 38,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 78.12,
@@ -662,7 +623,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 38.86,
-      "days_elapsed": 28,
+      "days_elapsed": 31,
       "mention_count": 2,
       "bucket": "hidden_gainer",
       "score": 77.63,
@@ -706,7 +667,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 47.13,
-      "days_elapsed": 29,
+      "days_elapsed": 32,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 77.56,
@@ -745,7 +706,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 36.92,
-      "days_elapsed": 9,
+      "days_elapsed": 12,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 77.3,
@@ -768,45 +729,6 @@
       ]
     },
     {
-      "candidate_id": "KOSDAQ-356680-2026-12-01",
-      "stock_name": "엑스게이트",
-      "stock_name_en": "Axgate Co., Ltd.",
-      "stock_code": "356680",
-      "market": "KOSDAQ",
-      "sector": "소프트웨어",
-      "mention_date": "2026-12-01",
-      "basis_price": 19650.0,
-      "basis_price_date": "2026-12-01",
-      "latest_close": 27550.0,
-      "latest_close_date": "2026-12-24",
-      "currency": "KRW",
-      "return_pct": 40.2,
-      "days_elapsed": 23,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 76.24,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap",
-        "mention_only"
-      ],
-      "penalties": [
-        "mention_only_penalty"
-      ],
-      "auto_headline": "12월 1일 언급 이후 +40.2%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "삼프로TV",
-          "influencer_id": "sambro",
-          "recommendation_type": "mention_only",
-          "content_url": "https://www.youtube.com/watch?v=rLbflquNQto",
-          "reasoning_excerpt": "거래대금 상위 중소형주로 언급되었으나, 영상에서 구체적인 투자 의견이나 로봇 관련 연결성 없이 단순히 오늘의 시장 흐름 속에서 거래대금 상위 종목으로 나열되었습니다."
-        }
-      ]
-    },
-    {
       "candidate_id": "KOSDAQ-083650-2026-11-20",
       "stock_name": "비에이치아이",
       "stock_name_en": "BHI Co., Ltd.",
@@ -820,7 +742,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 40.15,
-      "days_elapsed": 34,
+      "days_elapsed": 37,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 74.18,
@@ -856,7 +778,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 38.97,
-      "days_elapsed": 29,
+      "days_elapsed": 32,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 72.76,
@@ -879,6 +801,42 @@
       ]
     },
     {
+      "candidate_id": "NYSE-DELL-2026-11-25",
+      "stock_name": "Dell Technologies",
+      "stock_name_en": "Dell Technologies",
+      "stock_code": "DELL",
+      "market": "NYSE",
+      "sector": "IT/하드웨어",
+      "mention_date": "2026-11-25",
+      "basis_price": 266.96,
+      "basis_price_date": "2026-11-25",
+      "latest_close": 369.71,
+      "latest_close_date": "2026-12-24",
+      "currency": "USD",
+      "return_pct": 38.49,
+      "days_elapsed": 32,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 72.19,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap"
+      ],
+      "penalties": [],
+      "auto_headline": "11월 25일 언급 이후 +38.5%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "삼프로TV",
+          "influencer_id": "sambro",
+          "recommendation_type": "hold",
+          "content_url": "https://www.youtube.com/watch?v=8qJm0N09I-g",
+          "reasoning_excerpt": "어제 실적 발표 후 가이던스도 상향 조정했으며, 애프터마켓에서 2-3% 반등하고 있습니다. HP와 달리 공급 문제에 대한 우려가 상대적으로 적으며, 서버 수요 호조가 계속되고 있습니다. 다만 HP의 공급 문제 경고로 인한 섹터 약세에서 완전히 벗어나지 못한 상황입니다."
+        }
+      ]
+    },
+    {
       "candidate_id": "KOSPI-010120-2026-11-26",
       "stock_name": "LS ELECTRIC",
       "stock_name_en": "LS ELECTRIC Co., Ltd.",
@@ -892,7 +850,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 37.88,
-      "days_elapsed": 28,
+      "days_elapsed": 31,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 71.46,
@@ -915,6 +873,84 @@
       ]
     },
     {
+      "candidate_id": "KOSDAQ-042510-2026-12-04",
+      "stock_name": "라온시큐어",
+      "stock_name_en": "RaonSecure Co., Ltd.",
+      "stock_code": "042510",
+      "market": "KOSDAQ",
+      "sector": "소프트웨어",
+      "mention_date": "2026-12-04",
+      "basis_price": 20900.0,
+      "basis_price_date": "2026-12-04",
+      "latest_close": 28100.0,
+      "latest_close_date": "2026-12-24",
+      "currency": "KRW",
+      "return_pct": 34.45,
+      "days_elapsed": 23,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 69.34,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap",
+        "mention_only"
+      ],
+      "penalties": [
+        "mention_only_penalty"
+      ],
+      "auto_headline": "12월 4일 언급 이후 +34.5%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "삼프로TV",
+          "influencer_id": "sambro",
+          "recommendation_type": "mention_only",
+          "content_url": "https://www.youtube.com/watch?v=884T3YYMBfU",
+          "reasoning_excerpt": "보안 관련 종목으로 최근 급등장을 보이고 있다. 암호화폐 보안 위협과 AI 기반 사이버 위협이 증가하면서 보안소프트웨어 수요가 확대되는 추세를 타고 있다. 단순 언급 수준이며 진입 타이밍이 중요하다."
+        }
+      ]
+    },
+    {
+      "candidate_id": "KOSDAQ-356680-2026-12-01",
+      "stock_name": "엑스게이트",
+      "stock_name_en": "Axgate Co., Ltd.",
+      "stock_code": "356680",
+      "market": "KOSDAQ",
+      "sector": "소프트웨어",
+      "mention_date": "2026-12-01",
+      "basis_price": 19650.0,
+      "basis_price_date": "2026-12-01",
+      "latest_close": 27550.0,
+      "latest_close_date": "2026-12-24",
+      "currency": "KRW",
+      "return_pct": 40.2,
+      "days_elapsed": 26,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 69.24,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap",
+        "mention_only"
+      ],
+      "penalties": [
+        "mention_only_penalty"
+      ],
+      "auto_headline": "12월 1일 언급 이후 +40.2%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "삼프로TV",
+          "influencer_id": "sambro",
+          "recommendation_type": "mention_only",
+          "content_url": "https://www.youtube.com/watch?v=rLbflquNQto",
+          "reasoning_excerpt": "거래대금 상위 중소형주로 언급되었으나, 영상에서 구체적인 투자 의견이나 로봇 관련 연결성 없이 단순히 오늘의 시장 흐름 속에서 거래대금 상위 종목으로 나열되었습니다."
+        }
+      ]
+    },
+    {
       "candidate_id": "NASDAQ-MU-2026-11-25",
       "stock_name": "Micron",
       "stock_name_en": "Micron",
@@ -924,14 +960,14 @@
       "mention_date": "2026-11-25",
       "basis_price": 576.545,
       "basis_price_date": "2026-11-25",
-      "latest_close": 765.45,
+      "latest_close": 760.19,
       "latest_close_date": "2026-12-24",
       "currency": "USD",
-      "return_pct": 32.77,
-      "days_elapsed": 29,
+      "return_pct": 31.85,
+      "days_elapsed": 32,
       "mention_count": 3,
       "bucket": "hidden_gainer",
-      "score": 70.32,
+      "score": 69.22,
       "flags": [
         "price_verified",
         "has_video_url",
@@ -942,7 +978,7 @@
       "penalties": [
         "mention_only_penalty"
       ],
-      "auto_headline": "11월 25일 언급 이후 +32.8%",
+      "auto_headline": "11월 25일 언급 이후 +31.9%",
       "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
       "mentions": [
         {
@@ -969,81 +1005,6 @@
       ]
     },
     {
-      "candidate_id": "KOSDAQ-042510-2026-12-04",
-      "stock_name": "라온시큐어",
-      "stock_name_en": "RaonSecure Co., Ltd.",
-      "stock_code": "042510",
-      "market": "KOSDAQ",
-      "sector": "소프트웨어",
-      "mention_date": "2026-12-04",
-      "basis_price": 20900.0,
-      "basis_price_date": "2026-12-04",
-      "latest_close": 28100.0,
-      "latest_close_date": "2026-12-24",
-      "currency": "KRW",
-      "return_pct": 34.45,
-      "days_elapsed": 20,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 69.34,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap",
-        "mention_only"
-      ],
-      "penalties": [
-        "mention_only_penalty"
-      ],
-      "auto_headline": "12월 4일 언급 이후 +34.5%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "삼프로TV",
-          "influencer_id": "sambro",
-          "recommendation_type": "mention_only",
-          "content_url": "https://www.youtube.com/watch?v=884T3YYMBfU",
-          "reasoning_excerpt": "보안 관련 종목으로 최근 급등장을 보이고 있다. 암호화폐 보안 위협과 AI 기반 사이버 위협이 증가하면서 보안소프트웨어 수요가 확대되는 추세를 타고 있다. 단순 언급 수준이며 진입 타이밍이 중요하다."
-        }
-      ]
-    },
-    {
-      "candidate_id": "NYSE-DELL-2026-11-25",
-      "stock_name": "Dell Technologies",
-      "stock_name_en": "Dell Technologies",
-      "stock_code": "DELL",
-      "market": "NYSE",
-      "sector": "IT/하드웨어",
-      "mention_date": "2026-11-25",
-      "basis_price": 266.96,
-      "basis_price_date": "2026-11-25",
-      "latest_close": 360.42,
-      "latest_close_date": "2026-12-24",
-      "currency": "USD",
-      "return_pct": 35.01,
-      "days_elapsed": 29,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 68.01,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap"
-      ],
-      "penalties": [],
-      "auto_headline": "11월 25일 언급 이후 +35.0%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "삼프로TV",
-          "influencer_id": "sambro",
-          "recommendation_type": "hold",
-          "content_url": "https://www.youtube.com/watch?v=8qJm0N09I-g",
-          "reasoning_excerpt": "어제 실적 발표 후 가이던스도 상향 조정했으며, 애프터마켓에서 2-3% 반등하고 있습니다. HP와 달리 공급 문제에 대한 우려가 상대적으로 적으며, 서버 수요 호조가 계속되고 있습니다. 다만 HP의 공급 문제 경고로 인한 섹터 약세에서 완전히 벗어나지 못한 상황입니다."
-        }
-      ]
-    },
-    {
       "candidate_id": "NYSE-ORCL-2026-12-15",
       "stock_name": "Oracle",
       "stock_name_en": "Oracle",
@@ -1053,14 +1014,14 @@
       "mention_date": "2026-12-15",
       "basis_price": 102.76,
       "basis_price_date": "2026-12-15",
-      "latest_close": 119.7127,
+      "latest_close": 120.04,
       "latest_close_date": "2026-12-24",
       "currency": "USD",
-      "return_pct": 16.5,
-      "days_elapsed": 9,
+      "return_pct": 16.82,
+      "days_elapsed": 12,
       "mention_count": 6,
       "bucket": "hidden_gainer",
-      "score": 67.8,
+      "score": 68.18,
       "flags": [
         "price_verified",
         "has_video_url",
@@ -1068,7 +1029,7 @@
         "non_mega_cap"
       ],
       "penalties": [],
-      "auto_headline": "12월 15일 언급 이후 +16.5%",
+      "auto_headline": "12월 15일 언급 이후 +16.8%",
       "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
       "mentions": [
         {
@@ -1129,7 +1090,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 32.89,
-      "days_elapsed": 16,
+      "days_elapsed": 19,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 67.47,
@@ -1168,7 +1129,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 38.26,
-      "days_elapsed": 30,
+      "days_elapsed": 33,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 66.91,
@@ -1194,45 +1155,6 @@
       ]
     },
     {
-      "candidate_id": "KOSPI-062040-2026-11-29",
-      "stock_name": "산일전기",
-      "stock_name_en": "SANIL ELECTRIC",
-      "stock_code": "062040",
-      "market": "KOSPI",
-      "sector": "2차전지",
-      "mention_date": "2026-11-29",
-      "basis_price": 103100.0,
-      "basis_price_date": "2026-11-27",
-      "latest_close": 136400.0,
-      "latest_close_date": "2026-12-24",
-      "currency": "KRW",
-      "return_pct": 32.3,
-      "days_elapsed": 25,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 66.76,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap",
-        "mention_only"
-      ],
-      "penalties": [
-        "mention_only_penalty"
-      ],
-      "auto_headline": "11월 29일 언급 이후 +32.3%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "경제 원탑",
-          "influencer_id": "etop1",
-          "recommendation_type": "mention_only",
-          "content_url": "https://www.youtube.com/watch?v=_z_r1RFTZx0",
-          "reasoning_excerpt": "전력기기 섹터의 대안 기업으로 언급되었으나 LS전기에 비해 선호도가 낮습니다. 투자자 성향에 따라 선택 가능하지만 명시적 추천은 없습니다."
-        }
-      ]
-    },
-    {
       "candidate_id": "KOSPI-011070-2026-11-27",
       "stock_name": "LG이노텍",
       "stock_name_en": "LG Innotek Co., Ltd.",
@@ -1246,7 +1168,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 33.82,
-      "days_elapsed": 27,
+      "days_elapsed": 30,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 66.58,
@@ -1269,6 +1191,42 @@
       ]
     },
     {
+      "candidate_id": "KOSDAQ-277810-2026-11-21",
+      "stock_name": "레인보우로보틱스",
+      "stock_name_en": "Rainbow Robotics Co.,Ltd.",
+      "stock_code": "277810",
+      "market": "KOSDAQ",
+      "sector": "산업재",
+      "mention_date": "2026-11-21",
+      "basis_price": 403000.0,
+      "basis_price_date": "2026-11-20",
+      "latest_close": 537000.0,
+      "latest_close_date": "2026-12-24",
+      "currency": "KRW",
+      "return_pct": 33.25,
+      "days_elapsed": 36,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 65.9,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap"
+      ],
+      "penalties": [],
+      "auto_headline": "11월 21일 언급 이후 +33.2%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "김작가TV",
+          "influencer_id": "kimwriter",
+          "recommendation_type": "buy",
+          "content_url": "https://www.youtube.com/watch?v=mVbORW1vjDY",
+          "reasoning_excerpt": "CES 개최 임박으로 로봇 관련주에 대한 테마성 상승이 예상됩니다. 최근 19% 급등한 사례에서 보듯 로봇 산업에 대한 시장의 관심이 집중되고 있습니다. 에이전틱 AI 구현 단계에서 로봇은 가장 주목할 만한 응용 분야로, CES에서의 신제품 공개가 긍정적 모멘텀을 제공할 수 있습니다. 다만 이는 테마성 단기 수익 기회로 "
+        }
+      ]
+    },
+    {
       "candidate_id": "KOSDAQ-032190-2026-12-07",
       "stock_name": "다우데이타",
       "stock_name_en": "Daou Data Corp.",
@@ -1282,7 +1240,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 26.83,
-      "days_elapsed": 17,
+      "days_elapsed": 20,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 65.2,
@@ -1305,45 +1263,6 @@
       ]
     },
     {
-      "candidate_id": "KOSPI-006260-2026-11-30",
-      "stock_name": "LS",
-      "stock_name_en": "LS Corp.",
-      "stock_code": "006260",
-      "market": "KOSPI",
-      "sector": "2차전지",
-      "mention_date": "2026-11-30",
-      "basis_price": 182700.0,
-      "basis_price_date": "2026-11-30",
-      "latest_close": 237500.0,
-      "latest_close_date": "2026-12-24",
-      "currency": "KRW",
-      "return_pct": 29.99,
-      "days_elapsed": 24,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 63.99,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap",
-        "mention_only"
-      ],
-      "penalties": [
-        "mention_only_penalty"
-      ],
-      "auto_headline": "11월 30일 언급 이후 +30.0%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "한국경제TV",
-          "influencer_id": "hankooktv",
-          "recommendation_type": "mention_only",
-          "content_url": "https://www.youtube.com/watch?v=RFQfu-kojuE",
-          "reasoning_excerpt": "AIDC 관련주로 최근 상장되어 관심이 높아지고 있습니다. 데이터센터 관련 인프라 공급으로 수혜 가능성이 있으나, 신규 상장으로 인한 변동성이 크고 리스크가 존재합니다."
-        }
-      ]
-    },
-    {
       "candidate_id": "KOSDAQ-095610-2026-11-24",
       "stock_name": "테스",
       "stock_name_en": "TES Co., Ltd",
@@ -1357,7 +1276,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 35.72,
-      "days_elapsed": 30,
+      "days_elapsed": 33,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 63.86,
@@ -1383,42 +1302,6 @@
       ]
     },
     {
-      "candidate_id": "NASDAQ-PANW-2026-12-01",
-      "stock_name": "Palo Alto Networks",
-      "stock_name_en": "Palo Alto Networks",
-      "stock_code": "PANW",
-      "market": "NASDAQ",
-      "sector": "사이버보안",
-      "mention_date": "2026-12-01",
-      "basis_price": 395.18,
-      "basis_price_date": "2026-12-01",
-      "latest_close": 496.6,
-      "latest_close_date": "2026-12-23",
-      "currency": "USD",
-      "return_pct": 25.66,
-      "days_elapsed": 23,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 63.79,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap"
-      ],
-      "penalties": [],
-      "auto_headline": "12월 1일 언급 이후 +25.7%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "삼프로TV",
-          "influencer_id": "sambro",
-          "recommendation_type": "buy",
-          "content_url": "https://www.youtube.com/watch?v=VOYPf13NE4k",
-          "reasoning_excerpt": "보안주 전반이 강세를 나타내는 가운데 팔로알토가 10% 급등했습니다. 최근 보안 관련 이슈와 이벤트들이 증가하면서 보안 솔루션 수요가 높아지고 있습니다. 엔트로픽 같은 AI 기업의 성장과 보안 중요성 증대가 긍정적 요인으로 작용하고 있습니다."
-        }
-      ]
-    },
-    {
       "candidate_id": "NASDAQ-PLTR-2026-11-26",
       "stock_name": "Palantir",
       "stock_name_en": "Palantir",
@@ -1428,14 +1311,14 @@
       "mention_date": "2026-11-26",
       "basis_price": 163.59,
       "basis_price_date": "2026-11-25",
-      "latest_close": 207.16,
+      "latest_close": 208.16,
       "latest_close_date": "2026-12-24",
       "currency": "USD",
-      "return_pct": 26.63,
-      "days_elapsed": 28,
+      "return_pct": 27.24,
+      "days_elapsed": 31,
       "mention_count": 2,
       "bucket": "hidden_gainer",
-      "score": 62.96,
+      "score": 63.69,
       "flags": [
         "price_verified",
         "has_video_url",
@@ -1443,7 +1326,7 @@
         "non_mega_cap"
       ],
       "penalties": [],
-      "auto_headline": "11월 26일 언급 이후 +26.6%",
+      "auto_headline": "11월 26일 언급 이후 +27.2%",
       "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
       "mentions": [
         {
@@ -1476,7 +1359,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 30.09,
-      "days_elapsed": 28,
+      "days_elapsed": 31,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 62.11,
@@ -1512,7 +1395,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 21.51,
-      "days_elapsed": 34,
+      "days_elapsed": 37,
       "mention_count": 3,
       "bucket": "hidden_gainer",
       "score": 61.81,
@@ -1563,7 +1446,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 29.82,
-      "days_elapsed": 35,
+      "days_elapsed": 38,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 61.78,
@@ -1599,7 +1482,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 29.59,
-      "days_elapsed": 29,
+      "days_elapsed": 32,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 61.51,
@@ -1635,7 +1518,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 23.75,
-      "days_elapsed": 14,
+      "days_elapsed": 17,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 61.5,
@@ -1658,42 +1541,6 @@
       ]
     },
     {
-      "candidate_id": "KOSDAQ-466100-2026-11-26",
-      "stock_name": "클로봇",
-      "stock_name_en": "CLOBOT",
-      "stock_code": "466100",
-      "market": "KOSDAQ",
-      "sector": "클라우드/인프라",
-      "mention_date": "2026-11-26",
-      "basis_price": 18860.0,
-      "basis_price_date": "2026-11-26",
-      "latest_close": 24350.0,
-      "latest_close_date": "2026-12-24",
-      "currency": "KRW",
-      "return_pct": 29.11,
-      "days_elapsed": 28,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 60.93,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap"
-      ],
-      "penalties": [],
-      "auto_headline": "11월 26일 언급 이후 +29.1%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "한국경제TV",
-          "influencer_id": "hankooktv",
-          "recommendation_type": "buy",
-          "content_url": "https://www.youtube.com/watch?v=h7szxmGkRww",
-          "reasoning_excerpt": "로봇 테마가 수급 방향성이 명확하게 잡혀있고, 내년 고생산 가능성이 높아 기대감이 형성되어 있습니다. 현재 코스닥의 상대적으로 양호한 수급 환경에서 테마 중심 포트폴리오로서 긍정적 평가를 받고 있습니다. 다만 밸류보다는 기대치에 의존하므로 중기적 관점의 접근이 필요합니다."
-        }
-      ]
-    },
-    {
       "candidate_id": "NASDAQ-META-2026-11-26",
       "stock_name": "Meta",
       "stock_name_en": "Meta",
@@ -1703,14 +1550,14 @@
       "mention_date": "2026-11-26",
       "basis_price": 609.89,
       "basis_price_date": "2026-11-25",
-      "latest_close": 731.4,
+      "latest_close": 736.89,
       "latest_close_date": "2026-12-24",
       "currency": "USD",
-      "return_pct": 19.92,
-      "days_elapsed": 28,
+      "return_pct": 20.82,
+      "days_elapsed": 31,
       "mention_count": 3,
       "bucket": "hidden_gainer",
-      "score": 59.9,
+      "score": 60.98,
       "flags": [
         "price_verified",
         "has_video_url",
@@ -1718,7 +1565,7 @@
         "non_mega_cap"
       ],
       "penalties": [],
-      "auto_headline": "11월 26일 언급 이후 +19.9%",
+      "auto_headline": "11월 26일 언급 이후 +20.8%",
       "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
       "mentions": [
         {
@@ -1745,6 +1592,120 @@
       ]
     },
     {
+      "candidate_id": "KOSDAQ-466100-2026-11-26",
+      "stock_name": "클로봇",
+      "stock_name_en": "CLOBOT",
+      "stock_code": "466100",
+      "market": "KOSDAQ",
+      "sector": "클라우드/인프라",
+      "mention_date": "2026-11-26",
+      "basis_price": 18860.0,
+      "basis_price_date": "2026-11-26",
+      "latest_close": 24350.0,
+      "latest_close_date": "2026-12-24",
+      "currency": "KRW",
+      "return_pct": 29.11,
+      "days_elapsed": 31,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 60.93,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap"
+      ],
+      "penalties": [],
+      "auto_headline": "11월 26일 언급 이후 +29.1%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "buy",
+          "content_url": "https://www.youtube.com/watch?v=h7szxmGkRww",
+          "reasoning_excerpt": "로봇 테마가 수급 방향성이 명확하게 잡혀있고, 내년 고생산 가능성이 높아 기대감이 형성되어 있습니다. 현재 코스닥의 상대적으로 양호한 수급 환경에서 테마 중심 포트폴리오로서 긍정적 평가를 받고 있습니다. 다만 밸류보다는 기대치에 의존하므로 중기적 관점의 접근이 필요합니다."
+        }
+      ]
+    },
+    {
+      "candidate_id": "KOSPI-062040-2026-11-29",
+      "stock_name": "산일전기",
+      "stock_name_en": "SANIL ELECTRIC",
+      "stock_code": "062040",
+      "market": "KOSPI",
+      "sector": "2차전지",
+      "mention_date": "2026-11-29",
+      "basis_price": 103100.0,
+      "basis_price_date": "2026-11-27",
+      "latest_close": 136400.0,
+      "latest_close_date": "2026-12-24",
+      "currency": "KRW",
+      "return_pct": 32.3,
+      "days_elapsed": 28,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 59.76,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap",
+        "mention_only"
+      ],
+      "penalties": [
+        "mention_only_penalty"
+      ],
+      "auto_headline": "11월 29일 언급 이후 +32.3%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "경제 원탑",
+          "influencer_id": "etop1",
+          "recommendation_type": "mention_only",
+          "content_url": "https://www.youtube.com/watch?v=_z_r1RFTZx0",
+          "reasoning_excerpt": "전력기기 섹터의 대안 기업으로 언급되었으나 LS전기에 비해 선호도가 낮습니다. 투자자 성향에 따라 선택 가능하지만 명시적 추천은 없습니다."
+        }
+      ]
+    },
+    {
+      "candidate_id": "NYSE-CPNG-2026-11-18",
+      "stock_name": "Coupang",
+      "stock_name_en": "Coupang",
+      "stock_code": "CPNG",
+      "market": "NYSE",
+      "sector": "이커머스",
+      "mention_date": "2026-11-18",
+      "basis_price": 13.94,
+      "basis_price_date": "2026-11-18",
+      "latest_close": 18.44,
+      "latest_close_date": "2026-12-24",
+      "currency": "USD",
+      "return_pct": 32.28,
+      "days_elapsed": 39,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 59.74,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap",
+        "mention_only"
+      ],
+      "penalties": [
+        "mention_only_penalty"
+      ],
+      "auto_headline": "11월 18일 언급 이후 +32.3%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "mention_only",
+          "content_url": "https://www.youtube.com/watch?v=zza6u4RX1ns",
+          "reasoning_excerpt": "로켓배송으로 온라인 물류 시장을 주도하고 있으나, 영상에서는 네이버의 1조원 물류 투자와의 비교 맥락에서만 언급됩니다. 2020-2023년 적자에서 흑자 전환에 성공했으며 투자 비용 회수가 진행 중입니다. 감가상각비 감소로 영업 이익 개선이 진행되는 상황이지만, 명시적 추천 의견은 없습니다."
+        }
+      ]
+    },
+    {
       "candidate_id": "KOSDAQ-452430-2026-12-17",
       "stock_name": "사피엔반도체",
       "stock_name_en": null,
@@ -1758,7 +1719,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 26.36,
-      "days_elapsed": 7,
+      "days_elapsed": 10,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 59.63,
@@ -1797,7 +1758,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 26.26,
-      "days_elapsed": 13,
+      "days_elapsed": 16,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 59.51,
@@ -1823,6 +1784,42 @@
       ]
     },
     {
+      "candidate_id": "NASDAQ-PANW-2026-12-01",
+      "stock_name": "Palo Alto Networks",
+      "stock_name_en": "Palo Alto Networks",
+      "stock_code": "PANW",
+      "market": "NASDAQ",
+      "sector": "사이버보안",
+      "mention_date": "2026-12-01",
+      "basis_price": 395.18,
+      "basis_price_date": "2026-12-01",
+      "latest_close": 500.95,
+      "latest_close_date": "2026-12-24",
+      "currency": "USD",
+      "return_pct": 26.77,
+      "days_elapsed": 26,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 58.12,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap"
+      ],
+      "penalties": [],
+      "auto_headline": "12월 1일 언급 이후 +26.8%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "삼프로TV",
+          "influencer_id": "sambro",
+          "recommendation_type": "buy",
+          "content_url": "https://www.youtube.com/watch?v=VOYPf13NE4k",
+          "reasoning_excerpt": "보안주 전반이 강세를 나타내는 가운데 팔로알토가 10% 급등했습니다. 최근 보안 관련 이슈와 이벤트들이 증가하면서 보안 솔루션 수요가 높아지고 있습니다. 엔트로픽 같은 AI 기업의 성장과 보안 중요성 증대가 긍정적 요인으로 작용하고 있습니다."
+        }
+      ]
+    },
+    {
       "candidate_id": "KOSPI-034020-2026-11-18",
       "stock_name": "두산에너빌리티",
       "stock_name_en": "Doosan Enerbility Co., Ltd.",
@@ -1836,7 +1833,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 26.73,
-      "days_elapsed": 36,
+      "days_elapsed": 39,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 58.08,
@@ -1872,7 +1869,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 20.45,
-      "days_elapsed": 15,
+      "days_elapsed": 18,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 57.54,
@@ -1895,23 +1892,23 @@
       ]
     },
     {
-      "candidate_id": "NYSE-CPNG-2026-11-18",
-      "stock_name": "Coupang",
-      "stock_name_en": "Coupang",
-      "stock_code": "CPNG",
-      "market": "NYSE",
-      "sector": "이커머스",
-      "mention_date": "2026-11-18",
-      "basis_price": 13.94,
-      "basis_price_date": "2026-11-18",
-      "latest_close": 18.165,
+      "candidate_id": "KOSPI-006260-2026-11-30",
+      "stock_name": "LS",
+      "stock_name_en": "LS Corp.",
+      "stock_code": "006260",
+      "market": "KOSPI",
+      "sector": "2차전지",
+      "mention_date": "2026-11-30",
+      "basis_price": 182700.0,
+      "basis_price_date": "2026-11-30",
+      "latest_close": 237500.0,
       "latest_close_date": "2026-12-24",
-      "currency": "USD",
-      "return_pct": 30.31,
-      "days_elapsed": 36,
+      "currency": "KRW",
+      "return_pct": 29.99,
+      "days_elapsed": 27,
       "mention_count": 1,
       "bucket": "hidden_gainer",
-      "score": 57.37,
+      "score": 56.99,
       "flags": [
         "price_verified",
         "has_video_url",
@@ -1921,51 +1918,15 @@
       "penalties": [
         "mention_only_penalty"
       ],
-      "auto_headline": "11월 18일 언급 이후 +30.3%",
+      "auto_headline": "11월 30일 언급 이후 +30.0%",
       "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
       "mentions": [
         {
           "influencer_name": "한국경제TV",
           "influencer_id": "hankooktv",
           "recommendation_type": "mention_only",
-          "content_url": "https://www.youtube.com/watch?v=zza6u4RX1ns",
-          "reasoning_excerpt": "로켓배송으로 온라인 물류 시장을 주도하고 있으나, 영상에서는 네이버의 1조원 물류 투자와의 비교 맥락에서만 언급됩니다. 2020-2023년 적자에서 흑자 전환에 성공했으며 투자 비용 회수가 진행 중입니다. 감가상각비 감소로 영업 이익 개선이 진행되는 상황이지만, 명시적 추천 의견은 없습니다."
-        }
-      ]
-    },
-    {
-      "candidate_id": "KOSPI-004800-2026-12-01",
-      "stock_name": "효성",
-      "stock_name_en": "Hyosung Corporation",
-      "stock_code": "004800",
-      "market": "KOSPI",
-      "sector": "산업재",
-      "mention_date": "2026-12-01",
-      "basis_price": 131400.0,
-      "basis_price_date": "2026-12-01",
-      "latest_close": 157300.0,
-      "latest_close_date": "2026-12-24",
-      "currency": "KRW",
-      "return_pct": 19.71,
-      "days_elapsed": 23,
-      "mention_count": 1,
-      "bucket": "hidden_gainer",
-      "score": 56.65,
-      "flags": [
-        "price_verified",
-        "has_video_url",
-        "non_mega_cap"
-      ],
-      "penalties": [],
-      "auto_headline": "12월 1일 언급 이후 +19.7%",
-      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
-      "mentions": [
-        {
-          "influencer_name": "한국경제TV",
-          "influencer_id": "hankooktv",
-          "recommendation_type": "buy",
-          "content_url": "https://www.youtube.com/watch?v=ZyylJUxmpig",
-          "reasoning_excerpt": "전력 인프라 '빅3' 중 하나로 데이터센터 관련 수익을 계속 받을 수 있는 최선호주입니다. 데이터센터 프로젝트 추진으로 인한 전력기기 수요 증가가 주요 성장 동력이며, 현재 한국 전력기 종목들이 해외 경쟁사 대비 PER 10배대로 저평가되어 있어 밸류에이션 매력이 충분합니다."
+          "content_url": "https://www.youtube.com/watch?v=RFQfu-kojuE",
+          "reasoning_excerpt": "AIDC 관련주로 최근 상장되어 관심이 높아지고 있습니다. 데이터센터 관련 인프라 공급으로 수혜 가능성이 있으나, 신규 상장으로 인한 변동성이 크고 리스크가 존재합니다."
         }
       ]
     },
@@ -1983,7 +1944,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 25.19,
-      "days_elapsed": 30,
+      "days_elapsed": 33,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 56.23,
@@ -2019,7 +1980,7 @@
       "latest_close_date": "2026-12-24",
       "currency": "KRW",
       "return_pct": 25.17,
-      "days_elapsed": 28,
+      "days_elapsed": 31,
       "mention_count": 1,
       "bucket": "hidden_gainer",
       "score": 56.2,
@@ -2038,6 +1999,42 @@
           "recommendation_type": "hold",
           "content_url": "https://www.youtube.com/watch?v=h7szxmGkRww",
           "reasoning_excerpt": "삼성전자와의 높은 동조화로 인해 삼성전자의 반등 시 함께 상승할 가능성이 있습니다. 현재는 금리 인상 완료 국면에서 보험주의 가치가 부각될 여지가 있으나, 지수 약세의 영향을 직접적으로 받고 있습니다. 증시 심리 회복 시 방어 종목으로서의 가치와 동시에 반등 수혜 가능성을 모두 고려할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "candidate_id": "KOSDAQ-190510-2026-11-24",
+      "stock_name": "나무가",
+      "stock_name_en": null,
+      "stock_code": "190510",
+      "market": "KOSDAQ",
+      "sector": null,
+      "mention_date": "2026-11-24",
+      "basis_price": 15790.0,
+      "basis_price_date": "2026-11-24",
+      "latest_close": 19720.0,
+      "latest_close_date": "2026-12-24",
+      "currency": "KRW",
+      "return_pct": 24.89,
+      "days_elapsed": 33,
+      "mention_count": 1,
+      "bucket": "hidden_gainer",
+      "score": 55.87,
+      "flags": [
+        "price_verified",
+        "has_video_url",
+        "non_mega_cap"
+      ],
+      "penalties": [],
+      "auto_headline": "11월 24일 언급 이후 +24.9%",
+      "legal_note": "과거 가격 변화이며 투자 권유가 아닙니다.",
+      "mentions": [
+        {
+          "influencer_name": "한국경제TV",
+          "influencer_id": "hankooktv",
+          "recommendation_type": "hold",
+          "content_url": "https://www.youtube.com/watch?v=PCY70U4lIHM",
+          "reasoning_excerpt": "박한샘 대표 포트폴리오의 스마트폰 부품주로, 로봇 센서 사업으로의 다각화를 진행 중입니다. 현재 시장의 로봇 섹터 반등 흐름에 적합한 종목으로 평가되었으나, 중소형 종목의 한계로 큰 탄력을 보이지 못했습니다."
         }
       ]
     }
